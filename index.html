@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sinopia</title>
+<meta name="claude:search" content="A planner and live guide for hardware jams. Pick a dub techno, ambient dub or downbeat style and an energy shape, set tempo and length in bars or minutes, and it arranges the track entries, breakdowns and returns, all editable. Then perform with a huge countdown to the next move, such as bass in or kick out, following MIDI clock or tap tempo. Black screen, pixel type and a colour per track, like Tessera's MOSAIC palette; the screen turns yellow before a change. Also called Jam phrase counter. Like an arrangement view, cue sheet or visual metronome.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Plan a hardware jam, then follow a big countdown to every move. Dub techno, ambient dub and downbeat. Follows MIDI clock.">
+<style>
+@font-face{font-family:"Tessera Mono";font-display:block;src:url(data:font/woff;base64,d09GRgABAAAAAAwoAAoAAAAAOAQAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAADEAAABgRDvlomNtYXAAAAGoAAAAqQAAANRq0Gl3Z2x5ZgAAAywAAAZ+AAAvMvmORTRoZWFkAAAA9AAAADYAAAA2K18/OGhoZWEAAAEsAAAAHgAAACQEsgJaaG10eAAAAZgAAAANAAAA1gJYAABsb2NhAAACVAAAANYAAADWSkQ+R21heHAAAAFMAAAAGAAAACAAfgBObmFtZQAACawAAAD5AAABVkEZmDhwb3N0AAAKqAAAAX8AAANs143PEgABAAAAAQAAKL0HoV8PPPUAAQMgAAAAAOUq/gAAAAAA5Sr+AAAA/5wB9AOEAAAAAwACAAAAAAAAeJxjYGRgYNrzfw6QjGBgYEhh/MIAFEEBjABqGwQQAAB4nGNgZGBgyGLwYRBmAAEmBjQAABSwAM14nGNgYYpgnMDAysDCQAA0MDAwI/PtgYDhAIOCghrTnv9zgJItDCloWhQYGAANiQcCAAAAeJxjimAYhgAAS7oAWwAAAHicY2BgYGJgYGAGYhEgyQimWRgOAGktBgUgi4shgaGKoY5hIcNqhu0MuxmOMJxnuM5wh+E+wxOG9wzfGP4oiChIKsgqqP3/D9SjwJDIUA1Xu5/hOMNFhptAtQ8YnjN8ZPipIKwgoSADUvv/4f+D/4//X/p/zv+J//v+d//v/N/xv/1/6//s/5n/M/6nA81ieOD9wBnsIvyAi4EHykpl4GNIY+AAAGQqOusAAAAAAAAAAAAAKABEAI4AyAD/AUwBYwGQAbwB9QIZAjACPAJNAnACwALuAyIDVQOPA8QD/wQsBHQErwTMBO4FGgUtBVkFhwXSBh8GZgahBuwHGwdKB5EH4ggQCEQIkgi/CR4JeAnFCgAKVQqgCs8K/QtOC54MAQxQDJQMwgzxDRENQA1iDW0Nfg2rDdgOBA4lDk0OiQ6VDtEO/w9WD64QCxBuEMYRBhFBEX0RvRH4EjESaxKqEuMTUxOqFAIUXxTCFRoVUhWvFg0WbxbMFxsXKBc/F2IXhBeZAAB4nL1aS5IiNxCVaGPsNnYPQRBeeGETXnhhIhwTBDGLWcxiFrOYC8wBdIA+hA/AAXwUH0AH4CissZX6lH6ZKanArg66igKUT5kvP0qV+FpoIeRh8bd4EivxnXgRW/GjENvTcbdCXlrFY/FFZYf5TIivhJJXeU7Gs2MdzWvpz/Dd2yUfQKyFOeS1wPGT+Fn8Kn4Tv4s/6nGWpz1xXci5vcrr7TW7uCD4y0N8y2DyGopS4XqVoHHa0vJ8W4Nu5AFUd1vLs2YEC17mxlvhiFgm3NPmUNOfOThp3ze1fnQzLXWbSj0inyttVKyVVTYAsbZYw52LbmveQHsyPDonvMwYCQOmajTfMJPJWOfmISSiqZ1/ycMEjYIk6JG3yUilhPBzrShjWzsbT1l8obi1zLS7L94DtyyJLakPVs+W1vJK2XqJSJy0GiQEH79djKfA+OV4AiwDEUMegmXeVZbR8dvSftdEBPNtw9/9zlwfzAcLN4qJPjDKNAYw1v8UxYvZU54nvtdoOxnuZr9HmFyye++1pazWzVyA1to6OVDcwDfXcNuYpYPnLL+wCAxxBhx74hglRohvyLlnM8YkTLNTQbdgCWIOjJyNj4Sp36ValFfHlrbO+MgYeFFab5nIB3/XPiHY2ATCuWDEanAzecx+igH5zIAThptdk2vnmmVinZSrQZ52EddInGjZZCF4Hio1s1vlb9dACkWqD+IC63eVz4V5YPdSX/OT6p9kl35xuavErjWGs3L5jNGvqYZMDDskMazya5ujzeFDl/Z4ly4+4tG6/r2KwS8GX2fdjqy4O1VZUTO2XZhhDV55dbHbeYJjPER6Xwm6yIZwa1tIrDKn5hInzVkuphXxDJua7q1Cy1xR5+Zwb1dwF65DovBvjHlaZegcVLQ3uXPJ5rUNV8l7+N9G1vTyzYCXF5FrXb9vOPmQj6fswOKMO9ohtMc6m1O+OsEskmYsA8NXz4VFXAndUVnwkb3MJeHa5SyfQ+BM5Pw5ox+r0UkPH84dq8TnuNyhgtOlUbyVOboqyA1pVdYHC+POcUK+hqSyuNVLXMzTRWSjhixHTlmuowRXcNGpcoaWy7p8hdxLtOzXogaDW95M7tWlX5LtdI2ejkD60ZuOWb8T78UHeu7YNc02k/ySDKRUGV26FBJs9tKJHvWO9hqr9hK3uPKw7aJrEPUduZT27yqXVv97Anar80Pn0bgORvInHFz2+qHLhk2dkH0gQjfBhr39oL7ajNMSxjFCYwPRoV2Nuvo6XSMCY1xX0NajdGHD1Lqbwvb5+sx3hhRj/bvzGusPtCuM9EYejjB0LnlsSpGrj1yDm+7o/ZHHScXx8pp2pPT0Shr9sVou+8BM5I5t4NThenTcscJo2ztZBWK2Vk2FNTyRqgFip0QzRQBfv+Fe7rJO4uZ0FxDto25O+RocXm6cqoM6XF2GGDAdtwuLTp4LvU59jpRVKX3ywaDHDLYRsGsg3nq9Q4cZes1+5KnrEG3dv2uwS862P8KzBnSG7aqxXd18b40curkfkeLN9yMcbGLcZdbTQewwxU4/de16m3GEO3cS89mbST47q2aIoucju4ERY3r2rFHR2eGVY88ES6OHg/mzOxZbO4LdsWjg2RDyq4oogoiwGDhchVFrdeoGqxBwk3Srq8F99ff0Z6v6C5wa7DLZlWW70fT0CzX9OWij946hdZ3PB+J96cL7vox3Y6h9XLw8DndclzaRf6B35bs5ol3loh87hWRt08PuWcgH9V65X4nXRJh//iJrna4OZtbrLruYjao2rEBRfU0xIF915tfKbxwXTUTOZoKXGvf1mK7lwa4jR+U+s+xAfRKTHuqSMfE92m5JVqxclG2gbVs/8DZeMTWtmh5mcYd507IvIzGN1WQV7ePygMxnRiZiW0pyjK3dsrt03JKraKm4Wbfd8fqj+CQ+49XT7A7dFMGzQMg06/qDuJ/fQ+oUpmOB1ClYz+L/rFNotHidcgfeB9YpNGqqTpmP+7+oUxiO0HXKPVN4WJ3CsntI7806hX12rdynwDpEaE+IfnJtiJ+7Lq2gWoLH53pal9307Ece65xx5L7+eTT2Qd+iuoADsYHn5xzXGmLOXPRqGHvDw+56MreV0eOTuW5LtMja5kZHW1bCU03yHHoktt9nmyT8c7vWzsn4vvt3rrt/ZaT2OraBrNgtEfgo5TMXcDY18kWhHXKYx9RDtLjfnmLlk37xX3U69SsAAHicLY29asMwFIWP09JSKJ07arQH/+BAloxOyZKUNHjIFkSQLYEtBckh+BX6mH2MTj2pI3G55+p+5wjAEz4RYTofrElHeOU06Rme8YUHRI8vnL5xuOsI7/i56xne8Fu58+hNqwcRV4koi3Ihaq2cWEljTViK9W6TzrMidbYbRdwY31+lV3nwp7x3x8bZIdNJrUJQXoqts26v2ksnPSo4nDHCw6CFxgCBmK8Je4mCtaCquVEkBVaQJC0rYMl5jR02SDFHRjolY9Ex75bSkPLocaXH05/T43Fi78kdub/RA52a/9UkAq8iI+nf/m8d9nxpcWEqU/4ADCo/8wAAAHicfc/XVhRBFEDROSjmnLOCAbM9faumBxPOVIE5YAZzRPn/D1CO7/bDWb1W3951qzfR+/+z2usxwTrWM8kGNrKJzWxhK9vYzg52sovd7GEv+9jPAQ5yiMMc4SjHOM4JTnKKKaY5zRnOco4ZznOBi1ziMle4yjUa+rQEicyAjiGzXOcGN7nFbea4w4gxhco8C9zlHvd5wEMe8ZgnPOUZizznBS95xWve8JYllnnHez7wkU985gtf+cZ3fvCTFX7xm9XJlaZpG9u3rQ2bbLYD29mhnbUjO7bFVjtvF9Ya+qEf+qEf+qEf+qEf+qEf+qEf+qEf+qGf9JN+0k/6ST/pJ/2kn/STftJP+kk/6Sf9pJ/1s37Wz/pZP+tn/ayf9bN+1s/6WT/rZ/2sP9DvnOmc6ZzpnBl57sivY/3xv3f/Lf5bnCnuVtytuFtxvrhPcZ/iPkWheFbxrOJZRbOqVbWqVtWqN63etCpXzapZNatm/eu0TT/s0BZb19oO/gBtT5nEAA==) format("woff")}
+/* Tessera's MOSAIC inks first (yellow, blue, hot pink, green), then its other inks, one per track */
+:root{color-scheme:dark;--bg:#000;--ink:#ffd020;--text:#e6e0d0;--mid:#b9b2a0;--line:#3b3007;--px:"Tessera Mono",ui-monospace,Consolas,monospace}
+.k0{--k:#ffd020}.k1{--k:#88c0ff}.k2{--k:#ff58b0}.k3{--k:#60ff80}.k4{--k:#ff9028}.k5{--k:#c096ff}.k6{--k:#40e0d0}.k7{--k:#ff7064}.k8{--k:#ffb0d8}.k9{--k:#f0f0f0}.k10{--k:#b4ff00}.k11{--k:#00e6ff}
+html,body{height:100%}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.25 var(--px);overflow-x:clip}
+body.lead{--bg:#ffd020;--ink:#000;--line:#000}
+button,select,input,textarea{font:inherit;color:inherit;background:transparent;border:2px solid var(--ink);border-radius:0;min-height:44px;padding:6px 10px}
+button,select{cursor:pointer;touch-action:manipulation;text-transform:uppercase}
+select option{background:#000;color:#ffd020}
+button:disabled{opacity:.4;cursor:default}
+:is(button,select,input,textarea,circle):focus-visible{outline:2px solid #f0f0f0;outline-offset:2px}
+[aria-pressed=true],[aria-current=true],.go{background:var(--ink);color:var(--bg)}
+h1,h2{font-weight:400;margin:0;font-size:24px;line-height:1.15;text-transform:uppercase}
+#plan h2{border-bottom:2px dotted var(--ink);padding-bottom:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hint{font:15px/1.5 system-ui,sans-serif;margin:0;max-width:66ch;color:var(--mid)}
+main{max-width:1500px;margin:auto;padding:0 16px 24px;display:grid;gap:20px}
+main>header{border-bottom:2px solid var(--ink);margin:0 -16px;padding:9px 16px;text-transform:uppercase}
+#play{min-height:100%;grid-template-rows:auto auto minmax(0,1fr);gap:12px;align-content:start}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#plan header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-size:32px}.brand svg{width:32px;height:32px;flex:none}
+#tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px}
+#tpls button{text-align:left;padding:9px 12px}
+#tpls small{display:block;font-size:16px;margin-top:4px;color:var(--mid)}
+.fields{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}
+.fields label{display:grid;gap:5px;text-transform:uppercase}
+.num{width:96px;text-align:center}
+#total{font-size:24px;text-transform:uppercase;padding-bottom:9px}
+#shape{display:grid;gap:12px}#curve{width:100%;height:150px;border:2px solid var(--ink);touch-action:none;display:block}
+#curve path{fill:var(--ink)}#curve circle{fill:#ff58b0;stroke:#000;stroke-width:3;cursor:ns-resize}#curve.fix{touch-action:auto}
+/* The piece as a mosaic: a tile is 8 bars (more in a long piece), a dotted line is silence */
+.tl{position:relative;display:grid;gap:4px;--n:92px}
+.tl>div{display:grid;grid-template-columns:var(--n) minmax(0,1fr);align-items:center;color:var(--k,#ffd020)}
+.tl>div>span{overflow:hidden;white-space:nowrap;text-overflow:clip;padding-right:6px;text-transform:uppercase}
+.st{display:grid;height:26px}
+.st>*{border:0;min-height:0;padding:0;height:100%;background:radial-gradient(circle,var(--k) 1.1px,transparent 1.5px) 0 50%/8px 8px repeat-x}
+.st>.on{background:linear-gradient(90deg,var(--k) calc(100% - 3px),#000 0) 0 0/var(--t,100%) 100%}
+#tl1 button.st>*:hover,#tl1 .st>button:hover{box-shadow:inset 0 0 0 2px #f0f0f0}
+#tl2 .st{height:16px}#tl2 .hd .st{height:24px}#tl2 .past{opacity:.38}
+.hd .st>*{background:none;overflow:hidden;color:#ffd020;border-left:2px solid #ffd020;padding-left:3px;line-height:26px}
+.en .st{height:36px!important;align-items:end}.en .st>i{background:#ffd020}
+#head{position:absolute;top:0;bottom:0;width:4px;background:#f0f0f0;pointer-events:none}
+@media(max-width:600px){.tl{--n:80px}.hd .st>*{font-size:13px;padding-left:1px}}
+</style>
+<main id="plan">
+<header><h1 class="brand"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ffd020" d="M1 1h4v4h-4z"/><path fill="#88c0ff" d="M6 1h4v4h-4z"/><path fill="#ff58b0" d="M11 1h4v4h-4z"/><path fill="#60ff80" d="M1 6h4v4h-4z"/><path fill="#ff9028" d="M6 6h4v4h-4z"/><path fill="none" stroke="#cb410b" d="M11.5 6.5h3v3h-3z"/><path fill="#c096ff" d="M1 11h4v4h-4z"/><path fill="none" stroke="#cb410b" d="M6.5 11.5h3v3h-3z"/><path fill="none" stroke="#cb410b" d="M11.5 11.5h3v3h-3z"/></svg>Sinopia</h1><div class="row"><button id="toplay" class="go">Go to performance</button></div></header>
+<section class="row" aria-label="Pieces"><select id="pieces" aria-label="Saved pieces"></select><button id="new">New piece</button><button id="copy">Duplicate</button><button id="del">Delete</button><button id="undo">Undo</button><button id="share">Move to another device</button></section>
+<section class="fields" aria-label="Piece">
+<label>Name<input id="pname" maxlength="40"></label><label>BPM<input id="pbpm" class="num" inputmode="decimal"></label>
+<label>Length set by<select id="mode"><option value="bars">Bars</option><option value="time">Time</option></select></label>
+<label id="lb">Bars<input id="pbars" class="num" inputmode="numeric"></label><label id="lt">Minutes:seconds<input id="ptime" class="num"></label>
+<span id="total"></span></section>
+<section id="shape"><h2>Shape the piece</h2><p class="hint">Pick a style and a shape. It works out when each track enters, drops for a breakdown and returns, to fit your length. Every pick here rewrites the arrangement, and Undo brings the old one back.</p>
+<div class="row" id="styles"></div><div class="row" id="shapes"></div>
+<svg id="curve" role="group" aria-label="Energy over the piece"></svg>
+<div class="row"><span id="pkl"></span><button id="pk-" aria-label="Less">–</button><span id="pkv"></span><button id="pk+" aria-label="More">+</button><span id="dkl">Drops</span><button id="dk-" aria-label="Fewer drops">–</button><span id="dkv"></span><button id="dk+" aria-label="More drops">+</button><button id="roll">Roll another version</button></div></section>
+<section aria-label="Templates" style="display:grid;gap:8px"><h2>Or start from a set template</h2><div id="tpls"></div></section>
+<section style="display:grid;gap:10px"><h2>Arrangement</h2><p class="hint">Tap a block to switch a track on or off in that section. A shaped piece is rearranged when you change its length. Once you edit it by hand, or use a template, sections stretch to fit instead.</p><div class="tl" id="tl1"></div></section>
+<section style="display:grid;gap:10px"><h2>Tracks</h2><p class="hint">The role decides when a track comes and goes when you shape a piece.</p><div class="row" id="trks"></div></section>
+<style>
+#secs{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,470px),1fr))}
+.sec{border:2px solid var(--ink);padding:10px;display:grid;gap:8px;align-content:start}
+.sec .top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center}
+.sec .top>span:last-child{color:var(--mid);text-align:right}
+.sec .chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:5px 8px;border-color:var(--k);color:var(--k)}
+.chips [aria-pressed=true]{background:var(--k);color:#000}
+.sec input{width:100%}.sec .bars{width:58px;text-align:center;padding:4px}.sec .row button{padding:6px 8px}
+.sec>input{color:var(--text);border-color:var(--line)}
+.trk{display:flex;color:var(--k)}.trk>*{border-color:var(--k)}.trk input{width:118px}.trk select{border-left:0;width:112px;padding:4px 6px}.trk button{border-left:0;padding:4px 14px}
+@media(max-width:480px){.sec .top{grid-template-columns:auto minmax(0,1fr)}.sec .top>span:last-child{grid-column:1/-1;text-align:left}}
+</style>
+<section style="display:grid;gap:10px"><h2>Sections</h2><div id="secs"></div><div class="row"><button id="addsec">Add section</button></div></section>
+</main>
+<style>
+#play header{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:center}
+#stage{display:grid;gap:12px 28px;align-items:center;padding-block:10px}
+#num{pointer-events:none;overflow:hidden;display:flex;align-items:flex-end;gap:14px}
+#big{font-size:min(32vh,46vw);line-height:.86;letter-spacing:-.06em}
+#unit{font-size:clamp(16px,2.4vw,32px);line-height:1.1;white-space:pre-line;text-transform:uppercase}
+#next{display:grid;gap:12px}
+#lab{font-size:24px;text-transform:uppercase}
+#acts{display:grid;gap:10px;font-size:clamp(32px,4.6vw,64px);line-height:1;text-transform:uppercase}
+#acts.many{font-size:clamp(24px,3.2vw,44px)}
+#acts>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#acts em{font-style:normal;min-width:2.5em}
+#acts b{font-weight:400;padding:.1em .22em .06em;border:4px solid var(--k);background:var(--k);color:#000;overflow-wrap:anywhere}
+#acts .out b{background:#000;color:var(--k)}
+.lead #acts b{border-color:#000}.lead #acts .out b{box-shadow:none}
+#acts b.all{border:0;padding:.18em .3em .12em;background:linear-gradient(90deg,#ffd020 25%,#88c0ff 0 50%,#ff58b0 0 75%,#60ff80 0)}
+.lead #acts b.all{outline:4px solid #000}
+#note{font-size:16px;line-height:1.4}
+#nowbar{padding:9px 12px;border:2px solid var(--ink)}
+#nowbar.fresh{background:var(--ink);color:var(--bg)}
+/* Bars: each four take the next MOSAIC ink, so you can see which quarter of the phrase you are in */
+#grid{display:grid;gap:5px;grid-template-columns:repeat(var(--c),minmax(0,1fr))}
+.lead :is(#grid,#tl2){background:#000;outline:8px solid #000;margin:8px}
+.bar{border:2px solid var(--k);display:grid;grid-template-columns:repeat(4,1fr);height:clamp(26px,5.5vh,54px)}
+.bar.past{background:var(--k)}
+.bar i.on{background:var(--k)}.bar.pre{border-style:dashed}
+#lower{display:grid;gap:12px;align-content:start}
+#parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:6px}
+.part{text-align:left;min-height:56px;padding:6px 8px;line-height:1.2;background:#000;color:var(--k);border-color:var(--k)}
+.part small{display:block;font-size:13px;margin-top:3px;text-transform:none}
+.part.on{background:var(--k);color:#000}
+.part.armed{outline:3px dashed var(--k);outline-offset:-8px;padding:10px 12px}.part.on.armed{outline-color:#000}
+.lead .part{border-color:#000}
+#run{min-width:104px;font-size:24px}
+#say{min-height:1.25em;margin:0}
+@media(min-width:680px){#stage{grid-template-columns:auto minmax(0,1fr)}#big{font-size:min(44vh,22vw)}#num{min-width:36vw}#note{font-size:20px}}
+dialog{background:#000;color:#ffd020;border:2px solid #ffd020;width:min(600px,calc(100vw - 32px));padding:18px}
+dialog::backdrop{background:#000c}
+dialog p,dialog li{font:16px/1.5 system-ui,sans-serif;color:var(--text)}dialog ul{padding-left:20px}
+textarea{width:100%;height:120px;font:14px/1.4 ui-monospace,monospace;margin-bottom:10px}
+</style>
+<main id="play" hidden>
+<header><button id="toplan">Edit plan</button><span id="where"></span><span id="clock"></span><span id="src" role="status"></span></header>
+<section id="stage"><div id="num"><span id="big"></span><span id="unit"></span></div>
+<div id="next"><span id="lab"></span><div id="acts" aria-live="polite"></div><span id="note"></span></div></section>
+<div id="lower"><div id="grid"></div><div id="nowbar"></div>
+<div class="row"><button id="run" class="go">Start</button><button id="one">The 1 is now</button><button id="stay">Stay 8 more bars</button><button id="soon">Change sooner</button><button id="skip">Next section now</button><button id="redo">Restart section</button></div>
+<p id="say" role="status"></p>
+<div id="parts"></div><div class="tl" id="tl2"></div>
+<div class="row"><button id="back" aria-label="Move count back one bar">–1 bar</button><button id="fwd" aria-label="Move count forward one bar">+1 bar</button><span>BPM</span><button id="slow" aria-label="Slower">–</button><input id="bpm" class="num" inputmode="decimal" aria-label="BPM"><button id="fast" aria-label="Faster">+</button><button id="tap">Tap</button><button id="midi">MIDI clock</button><button id="full">Full screen</button><button id="help">Settings and help</button></div>
+</div>
+</main>
+<dialog id="dlg"><form method="dialog"><div class="row"><label for="warn">Turn yellow for the last</label><select id="warn"><option value="1">1 bar</option><option value="2">2 bars</option><option value="4">4 bars</option><option value="8">8 bars</option></select></div>
+<h2 style="margin-top:18px">How it works</h2>
+<ul><li>With MIDI clock, press play on your hardware and the guide starts at bar 1. Without it, set the tempo or tap it in, then press Start on a downbeat.</li>
+<li>"The 1 is now" lines the count up with the downbeat you just heard. It also corrects the tempo once four bars have passed since the last press.</li>
+<li>"Stay 8 more bars" delays the next change. "Change sooner" brings it forward to the next 4-bar line.</li>
+<li>Tap a track to add it to, or take it out of, the next change.</li>
+<li>Changes made while performing last until you press Start again. Your saved plan stays as it was.</li>
+<li>Keys: Space start or stop, D the 1, T tap, S stay, C change sooner, N next section now, left and right arrows shift one bar, 1 to 9 tracks.</li></ul>
+<button class="go">Done</button></form></dialog>
+<dialog id="mdlg"><form method="dialog"><h2>MIDI clock</h2><p id="mtext"></p><div class="row" style="margin-bottom:14px"><select id="inputs" aria-label="MIDI input" hidden></select></div><button class="go">Close</button></form></dialog>
+<dialog id="sdlg"><form method="dialog"><h2>Move to another device</h2><p>Copy this text and send it to yourself. On the other device, open this same window, paste the text here and press Load.</p><textarea id="code" aria-label="Plan text"></textarea><p id="smsg" role="status"></p><div class="row"><button type="button" id="docopy">Copy</button><button type="button" id="load">Load</button><button class="go">Close</button></div></form></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),now=()=>performance.now()+performance.timeOrigin,KEY='jam-planner-v2';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const pl=(n,w)=>n+' '+w+(n===1?'':'s');
+// Templates: name | bars | tracks playing | what to do
+const STD='Kick,Snare,Hats,Perc,Bass,Chords,Pad,FX',LET='KSHPBCAF';
+const TPL=[
+['Dub techno: slow build',122,`Chords alone|16|CF|Filter closed, open it slowly
+Kick in|16|KCF|
+Hats|16|KHCF|Ride the hat decay
+Bass|32|KHBCF|
+Full groove|32|KSHPBCF|Dub out single chord hits
+Breakdown|16|CAF|Push delay feedback, then pull it back
+Everything back|32|KSHPBCAF|
+Strip down|16|KHCF|
+Outro|16|CF|Close the filter, let the delays ring`],
+['Dub techno: two breakdowns',125,`Kick and noise|16|KF|
+Hats and perc|16|KHPF|
+Bass|16|KHPBF|
+Chords|32|KHPBCF|Open the chord filter
+First breakdown|16|CAF|Long reverb on the chords
+Groove back|32|KSHPBCF|
+Bass out tease|8|KHPCF|
+Bass back|24|KSHPBCF|
+Second breakdown|16|AF|Let everything dissolve
+Peak|32|KSHPBCAF|
+Strip down|16|KHPF|
+Outro|16|KF|`],
+['Dub techno: locked groove',118,`Kick and bass|16|KB|
+Chords|32|KBC|Small filter moves only
+Hats|32|KHBC|
+Perc|32|KHPBC|
+Kick out|8|HPBC|
+Kick back|32|KHPBC|Shift the chord decay
+Pad|32|KHPBCA|
+Bass out|8|KHPCA|
+Bass back|32|KSHPBCA|
+Outro|16|KC|`],
+['Ambient dub: long drift',80,`Texture|16|F|Noise and field recordings
+Pad|16|AF|
+Chords|16|CAF|One chord per bar, long delay
+Bass|24|BCAF|
+Soft pulse|24|KBCAF|Kick low and filtered
+Float|16|CAF|Kick and bass out
+Pulse back|24|KPBCAF|
+Dissolve|16|AF|Raise the reverb as parts leave
+Tail|8|F|`],
+['Ambient dub: heartbeat',100,`Kick and air|16|KF|
+Pad|16|KAF|
+Bass|32|KBAF|
+Chords|32|KBCAF|Send single hits to the delay
+Weightless|16|CAF|
+Heartbeat back|32|KHBCAF|
+Bass alone|8|BF|
+Last pass|24|KHBCAF|
+Outro|16|AF|`],
+['Downbeat: head nod',88,`Chords and crackle|8|CF|
+Beat in|8|KSHCF|
+Bass|16|KSHBCF|
+Perc|16|KSHPBCF|
+Beat drop|4|BCF|Echo the last snare
+Beat back|16|KSHPBCF|
+Breakdown|8|CAF|
+Everything back|24|KSHPBCAF|
+Outro|8|CF|`],
+['Downbeat: dub version',74,`Drums and bass|8|KSHB|
+Skank|16|KSHBC|Chords on the offbeat
+Drums and bass only|8|KSHB|Spring reverb on the snare
+Full|16|KSHPBCF|
+Bass out|8|KSHPCF|
+Bass back|16|KSHPBCF|
+Breakdown|8|BAF|
+Full again|16|KSHPBCAF|
+Echo out|8|CF|Catch the last hit in the delay`],
+['Open jam: just count 16s',120,Array.from({length:8},(_,i)=>'Phrase '+(i+1)+'|16||').join('\n')]];
+const ROLES=['kick','snare','hats','perc','bass','chords','pad','lead','fx'];
+const guess=n=>{n=n.toLowerCase();for(const[k,x]of[['kick',/kick|\bbd\b/],['snare',/snare|clap|rim|\bsd\b/],['hats',/hat|ride|cymb|shaker/],['bass',/bass|sub/],['chords',/chord|stab|skank|keys|organ|rhodes/],['pad',/pad|drone|string/],['lead',/lead|mel|arp|vox|voc|horn|guitar/],['fx',/fx|noise|field|texture|crackle|rain|atmos/]])if(x.test(n))return k;return'perc'};
+// Energy at which each role is playing: up = building, brk = inside a breakdown, down = leaving. Lowest number plays first
+const STY={
+dub:{n:'Dub techno',bpm:122,U:16,vary:[48,32,8],out:['bass','kick','chords'],
+ up:{chords:0,fx:0,kick:.16,hats:.32,bass:.44,perc:.58,snare:.72,pad:.86,lead:.8},
+ brk:{chords:0,pad:0,fx:0,hats:.36,perc:.5,lead:.5,bass:.62,kick:9,snare:9},
+ down:{chords:0,fx:0,kick:.2,hats:.34,perc:.46,bass:.52,lead:.8,snare:.72,pad:.7},
+ names:['Breakdown','Groove back','Full groove'],drop_n:'Everything on the one, filter wide open',ten_n:'Delay feedback up, then cut it on the last beat',
+ up_n:['Filter mostly closed, open it a little','Ride the hat decay','Send single chord hits to the delay','Lengthen the chord decay slowly','Leave space, move one thing at a time'],
+ brk_n:['Push delay feedback, then pull it back','Long reverb on the chords, open the filter','High-pass what is left, bring the lows back on the change'],
+ top_n:['Small filter moves only, let it roll','Dub out one chord hit every 4 bars','Shift the delay time, then return it'],
+ down_n:['Close the chord filter','Raise the reverb as parts leave','Let the delays ring out']},
+ambient:{n:'Ambient dub',bpm:84,U:16,vary:[64,32,8],out:['kick','bass'],
+ up:{fx:0,pad:.07,chords:.24,bass:.4,kick:.58,lead:.68,perc:.74,hats:.86,snare:.97},
+ brk:{fx:0,pad:0,chords:.08,bass:.4,lead:.3,perc:.6,hats:.8,kick:9,snare:9},
+ down:{fx:0,pad:0,chords:.26,bass:.42,kick:.62,lead:.6,perc:.8,hats:.9,snare:.97},
+ names:['Float','Pulse returns','Deepest point'],drop_n:'Everything lands together, let the bass bloom',ten_n:'Swell the reverb, then duck it on the last beat',
+ up_n:['One chord, long delay','Fade it in, no hard entries','Kick low and filtered','Let each part settle before the next'],
+ brk_n:['Let the delay carry it','Open the reverb wide','Drop to one sound for a few bars'],
+ top_n:['Slow filter swell over the whole section','Move the texture, leave the rhythm alone','Pitch the delay gently'],
+ down_n:['Raise the reverb as parts leave','Slow every movement down','Leave the texture running']},
+down:{n:'Downbeat',bpm:88,U:8,vary:[24,16,4],out:['kick+snare+hats','chords+pad','bass'],
+ up:{chords:0,fx:0,kick:.12,snare:.12,hats:.22,bass:.34,perc:.56,lead:.7,pad:.82},
+ brk:{bass:0,chords:0,fx:0,pad:.15,lead:.3,perc:.5,hats:.6,kick:9,snare:9},
+ down:{chords:0,fx:0,bass:.2,kick:.32,snare:.32,hats:.4,perc:.6,lead:.7,pad:.75},
+ names:['Beat drops out','Beat back','Full band'],drop_n:'Whole band on the one, keep the drums dry',ten_n:'Echo builds, then silence on the last beat',
+ up_n:['Keep the beat dry','Echo the odd snare','Bass sits behind the kick'],
+ brk_n:['Echo the last snare into the gap','Bass and chords only, spring reverb','Filter the chords down, then up'],
+ top_n:['Throw a snare into the delay','Mute the chords for a bar, then back','Let it nod, change little'],
+ down_n:['Catch the last hit in the delay','Fade the drums under the echo','Crackle and chords to finish']}};
+const SHP={drop:'Breakdown and drop',arch:'Arch',rise:'Rise',fall:'Fall',plateau:'Plateau',valley:'Valley',waves:'Waves',builds:'Builds',steps:'Steps',flat:'Flat',user:'Draw my own'};
+const G0=()=>({style:'dub',shape:'drop',peak:60,count:2,drops:1,seed:1,pts:[5,45,75,30,60,95,60,5]});
+// Breakdown and drop: a groove that holds something back, a breakdown, then everything at once
+const dropsAt=g=>g.drops===1?[g.peak/100]:g.drops===2?[.42,.72]:[.3,.52,.74];
+function zone(g,t,w=.14){const d=dropsAt(g),end=Math.max(.84,Math.min(.92,d.at(-1)+w));if(t>=end)return['down',.85*(1-t)/(1-end)];
+ for(const x of d)if(t>=x-w&&t<x)return['brk',.1+.12*Math.max(0,(t-x+w/2)/w*2)];
+ return t<d[0]?['up',.68*Math.min(1,t/((d[0]-w)*.8))]:['drop',1]}
+function curve(g,t){if(g.shape==='drop')return zone(g,t)[1];const p=g.peak/100,n=g.count,ez=x=>x<=0?0:x>=1?1:Math.sin(x*Math.PI/2),arch=t<p?ez(t/p):ez((1-t)/(1-p)),edge=Math.min(1,t/.16,(1-t)/.12);
+ switch(g.shape){case'rise':return t;case'fall':return 1-t;case'plateau':return Math.min(1,t/(p*.55),(1-t)/((1-p)*.5));
+ case'valley':return edge*(.2+.8*Math.min(1,Math.abs(t-p)/.22));
+ case'waves':{const x=t*n,k=Math.floor(Math.min(x,n-1e-6)),f=x-k,first=k===0,end=k===n-1,b=f<.55?(first?ez(f/.55):.2+.8*ez(Math.max(0,f-.12)/.35)):end?ez((1-f)/.45):f<.86?1:.2;return b*(.82+.18*(k+1)/n)}
+ case'builds':{const x=t*n,k=Math.min(n-1,Math.floor(x)),f=x-k;return Math.min(1,((k?.2:0)+f*1.05)*(k===n-1&&t>.93?.15:1))}
+ case'steps':return Math.ceil(arch*n-1e-9)/n*(t<.04||t>.96?.3:1);case'flat':return .78*edge;
+ case'user':{const x=t*7,k=Math.min(6,Math.floor(x));return(g.pts[k]+(g.pts[k+1]-g.pts[k])*(x-k))/100}}return arch}
+const cap=w=>w?w[0].toUpperCase()+w.slice(1):w;
+// Reads the energy curve phrase by phrase and turns it into sections
+function shapeIt(p,total){const g=p.gen,S=STY[g.style];total=Math.max(16,Math.round(total/4)*4);const U=total<S.U*8?(total<64?4:8):total>S.U*40?S.U*2:S.U,N=Math.max(2,Math.floor(total/U));
+ let q=g.seed*7919|0;const rnd=()=>{q=q+0x6D2B79F5|0;let t=Math.imul(q^q>>>15,1|q);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},used={};
+ const NEED=[[/hat/,'hats'],[/kick|beat dry/,'kick'],[/snare/,'snare'],[/bass/i,'bass'],[/chord/,'chords'],[/drums/,'kick']];
+ const pick=(k,on)=>{used[k]??=Math.floor(rnd()*9);const ok=S[k].filter(x=>k==='brk_n'||k==='down_n'||NEED.every(([w,z])=>!w.test(x)||p.roles.some((y,j)=>y===z&&on[j])));return ok.length?ok[used[k]++%ok.length]:''};
+ const jit={};p.roles.forEach(x=>jit[x]??=g.seed===1?0:(rnd()-.5)*.16);
+ const e=Array.from({length:N},(_,i)=>Math.max(0,Math.min(1,curve(g,(i+.5)/N))));
+ if(!['fall'].includes(g.shape))e[0]=Math.min(e[0],.13);if(g.shape!=='rise')e[N-1]=Math.min(e[N-1],.17);
+ const isD=g.shape==='drop',zs=isD?e.map((_,i)=>zone(g,(i+.5)/N,Math.max(1.001/N,Math.min(.16,64/total)))):[];if(isD)zs.forEach((z,i)=>e[i]=i===0?.1:i===N-1?.15:z[1]);
+ const top=Math.max(...e),out=[];let brkBefore=false;
+ e.forEach((v,i)=>{const mb=Math.max(0,...e.slice(0,i)),ma=Math.max(0,...e.slice(i+1));
+  const ph=isD?zs[i][0]:mb>.6&&v<mb-.3&&ma>v+.25?'brk':ma<=v+.02&&mb>v+.02?'down':'up',th=S[ph==='drop'?'up':ph];
+  const val=ph==='brk'?v:v/top,on=p.roles.map(x=>+(ph==='drop'||val>=(th[x]??.6)+((th[x]||0)>0&&th[x]<1?jit[x]:0)));
+  if(!on.some(Boolean)){const k=p.roles.reduce((a,x,j)=>(th[x]??.6)<(th[p.roles[a]]??.6)?j:a,0);on[k]=1}
+  const l=out.at(-1);
+  if(ph==='drop'&&l?.ph!=='drop'){out.push({n:'Drop',b:U,on,o:S.drop_n,ph,back:false});brkBefore=false;return}
+  // The end of a breakdown builds tension: tops creep in, kick and bass stay out
+  if(isD&&ph==='brk'&&zs[i+1]?.[0]==='drop'&&U>=8){const a=Math.floor(U/2),w=p.roles.map((x,j)=>+(on[j]&&x!=='bass'||['hats','perc'].includes(x)));
+   if(l?.ph==='brk'&&l.on.join()===on.join())l.b+=U-a;else out.push({n:'',b:U-a,on,o:'',ph,back:false});out.push({n:'Tension',b:a,on:w.some(Boolean)?w:on,o:S.ten_n,ph:'brk',back:false});brkBefore=true;return}
+  // More than two entries at once: let the first ones settle for half a phrase
+  const adds=l&&ph==='up'&&l.ph==='up'?on.map((x,j)=>x&&!l.on[j]?j:-1).filter(j=>j>=0).sort((a,b)=>(th[p.roles[a]]??.6)-(th[p.roles[b]]??.6)):[];
+  if(adds.length>2&&U>=8){const late=adds.slice(Math.ceil(adds.length/2));out.push({n:'',b:U/2,on:on.map((x,j)=>+(x&&!late.includes(j))),o:'',ph,back:false},{n:'',b:U/2,on,o:'',ph,back:false});brkBefore=false;return}
+  if(l&&l.on.join()===on.join()&&(l.ph===ph||l.ph!=='brk'&&ph!=='brk'))l.b+=U;else out.push({n:'',b:U,on,o:'',ph,back:brkBefore&&ph!=='brk'});brkBefore=ph==='brk'});
+ out.at(-1).b+=total-N*U;
+ // Long stretches get a short dropout ending on the phrase line, so there is always a next move
+ const [min,chunk,vl]=S.vary,res=[];let vi=g.seed-1;
+ for(const s of out){let left=s.b;const full=s.on.filter(Boolean).length;
+  while(left>=min&&s.ph!=='brk'&&full>=4){let d;for(let k=0;k<S.out.length&&!d;k++){const rs=S.out[(vi+k)%S.out.length].split('+');if(p.roles.some((x,j)=>s.on[j]&&rs.includes(x)))d=rs}vi++;
+   if(!d)break;res.push({...s,b:chunk-vl});const off=p.tracks.filter((_,j)=>s.on[j]&&d.includes(p.roles[j]));
+   res.push({n:(d.length>1&&d[0]==='kick'?'Drums':off.join(', '))+' out',b:vl,on:s.on.map((v,j)=>+(v&&!d.includes(p.roles[j]))),o:pick('top_n',s.on.map((v,j)=>+(v&&!d.includes(p.roles[j])))),ph:'var'});s.after=true;left-=chunk;s.back=false;s.n='';s.o='';s.ret=(d.length>1&&d[0]==='kick'?'Drums':off.join(', '))+' back'}
+  while(left>32+vl*2){const h=Math.min(32,Math.floor(left/2/8)*8||8);res.push({...s,b:h});left-=h;s.hold=true;s.n='';s.o=''}
+  if(left>0)res.push({...s,b:left})}
+ const max=Math.max(...res.map(s=>s.on.filter(Boolean).length));let prev=null,seen=false;
+ return res.map((s,i)=>{const add=p.tracks.filter((_,j)=>s.on[j]&&!prev?.on[j]),gone=p.tracks.filter((_,j)=>!s.on[j]&&prev?.on[j]),cnt=s.on.filter(Boolean).length;let n=s.n,o=s.o;
+  if(!n){if(i===0)n='Intro';else if(i===res.length-1&&g.shape!=='rise')n='Outro';else if(!add.length&&!gone.length)n=s.ph==='brk'?S.names[0]+', deeper':'Hold it there';
+   else if(prev?.ph==='var')n=add.length>2?'Drums back':add.join(', ')+' back';else if(s.ph==='brk')n=prev?.ph==='brk'?(add.length?'Building again':'Thinner still'):S.names[0];else if(prev?.ph==='brk')n=S.names[1];
+   else if(cnt===max&&!seen&&add.length)n=S.names[2];else if(add.length)n=add.length>2?'Groove fills out':add.join(' and ')+' in';else n=gone.length>2?'Strip down':gone.join(' and ')+' out'}
+  if(cnt===max)seen=true;if(!o)o=pick(s.ph==='brk'?'brk_n':s.ph==='down'?'down_n':cnt===max?'top_n':'up_n',s.on);prev=s;return{n:cap(n).slice(0,30),b:s.b,on:s.on,o}})}
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const make=(t,name)=>({id:uid(),name:name||t[0],bpm:t[1],mode:'bars',tracks:STD.split(','),roles:['kick','snare','hats','perc','bass','chords','pad','fx'],gen:{...G0(),style:/Ambient/.test(t[0])?'ambient':/Downbeat/.test(t[0])?'down':'dub'},auto:false,secs:t[2].split('\n').map(l=>{const[n,b,k,o]=l.split('|');return{n,b:+b,on:[...LET].map(c=>+k.includes(c)),o}})});
+const cleanGen=x=>{const g=G0(),n=(v,a,b,d)=>Number.isFinite(+v)?Math.min(b,Math.max(a,Math.round(+v))):d;if(x){if(STY[x.style])g.style=x.style;if(SHP[x.shape])g.shape=x.shape;g.peak=n(x.peak,10,90,60);g.count=n(x.count,2,8,2);g.drops=n(x.drops,1,3,1);g.seed=n(x.seed,1,1e6,1);if(Array.isArray(x.pts))g.pts=g.pts.map((d,i)=>n(x.pts[i],0,100,d))}return g};
+const clean=p=>{if(!p||!Array.isArray(p.secs)||!p.secs.length||!Array.isArray(p.tracks))throw 0;const tr=p.tracks.slice(0,12).map(x=>String(x).slice(0,12));
+ return{id:uid(),name:String(p.name||'Untitled').slice(0,40),bpm:Math.min(240,Math.max(40,+p.bpm||120)),mode:p.mode==='time'?'time':'bars',tracks:tr,roles:tr.map((x,i)=>ROLES.includes(p.roles?.[i])?p.roles[i]:guess(x)),auto:!!p.auto,gen:cleanGen(p.gen),secs:p.secs.slice(0,64).map(s=>({n:String(s.n||'').slice(0,30),b:Math.min(512,Math.max(1,Math.round(+s.b)||8)),on:tr.map((_,i)=>s.on?.[i]?1:0),o:String(s.o||'').slice(0,90)}))}};
+const fresh0=n=>{const p=make(TPL[0],n);p.auto=true;p.secs=shapeIt(p,192);return p};
+let D={pieces:[fresh0('Dub techno set')],cur:0,warn:2};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o?.pieces?.length){D=o;D.pieces.forEach(p=>p.gen=cleanGen(p.gen))}else{const w=JSON.parse(localStorage.getItem('jam-phrase-counter')||'{}').warn;if(w)D.warn=w}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch{}};
+const P=()=>D.pieces[D.cur],sum=s=>s.reduce((a,x)=>a+x.b,0),secsOf=b=>b*240/P().bpm;
+const hist=[];const mark=()=>{const j=JSON.stringify(D);if(hist.at(-1)!==j)hist.push(j);if(hist.length>60)hist.shift()};
+// ---------- Plan
+function scale(total){const s=P().secs;total=Math.max(4*s.length,Math.round(total/4)*4);const f=total/sum(s),g=total/s.length>=16?8:4;
+ s.forEach(x=>x.b=Math.max(4,Math.round(x.b*f/g)*g));let d=total-sum(s);
+ for(let k=0;d&&k<999;k++){const big=s.reduce((a,x)=>x.b>a.b?x:a),st=Math.sign(d)*Math.min(Math.abs(d),4);big.b+=st;d-=st}}
+const setLen=t=>{const p=P();if(p.auto)p.secs=shapeIt(p,t);else scale(t)};
+const readTime=v=>{const m=String(v).trim().split(/[:.]/);const r=m.length>1?+m[0]*60+ +m[1]:+m[0]*60;return r>0?r:0};
+const W={kick:3,bass:2.5,snare:1.5,hats:1.5,perc:1.2,chords:1.2,lead:1,pad:.8,fx:.5};
+function timeline(el,secs,tracks,tapable){const all=sum(secs),tile=[8,16,32,64].find(x=>all/x<=(el.clientWidth||900)/13)||128;const roles=P().roles,wt=roles.reduce((a,x)=>a+W[x],0)||1;const cols=`style="grid-template-columns:${secs.map(s=>s.b+'fr').join(' ')}"`;
+ const T=tapable?'button':'i';
+ el.innerHTML=`<div class="hd"><span></span><div class="st" ${cols}>${secs.map((s,j)=>`<span>${j+1}</span>`).join('')}</div></div>`+`<div class="en"><span>Energy</span><div class="st" ${cols}>${secs.map(s=>`<i style="height:${4+96*s.on.reduce((a,v,i)=>a+v*(W[roles[i]]||1),0)/wt}%"></i>`).join('')}</div></div>`+tracks.map((t,i)=>`<div class="k${i%12}"><span>${esc(t)}</span><div class="st" ${cols}>${secs.map((s,j)=>`<${T} data-c="${j},${i}" class="${s.on[i]?'on':''}" style="--t:${100/Math.max(1,Math.round(s.b/tile))}%"${tapable?` aria-pressed="${!!s.on[i]}" aria-label="${esc(t)}, section ${j+1}"`:''}></${T}>`).join('')}</div></div>`).join('')}
+function head(){const p=P(),b=sum(p.secs);$('pieces').replaceChildren(...D.pieces.map((x,i)=>new Option(x.name||'Untitled',i,false,i===D.cur)));
+ $('total').textContent=`${b} bars, ${mmss(secsOf(b))}`;$('lb').hidden=p.mode!=='bars';$('lt').hidden=p.mode!=='time';
+ for(const[i,v]of[['pname',p.name],['pbpm',+p.bpm.toFixed(1)],['pbars',b],['ptime',mmss(secsOf(b))],['mode',p.mode]])if(document.activeElement!==$(i))$(i).value=v;
+ $('undo').disabled=!hist.length;$('del').disabled=D.pieces.length<2;save()}
+function plan(){const p=P();head();drawShape();timeline($('tl1'),p.secs,p.tracks,true);
+ $('trks').innerHTML=p.tracks.map((t,i)=>`<span class="trk k${i}"><input id="t${i}" value="${esc(t)}" maxlength="12" aria-label="Track ${i+1} name"><select id="r${i}" aria-label="Role of ${esc(t)}">${ROLES.map(x=>`<option${x===p.roles[i]?' selected':''}>${x}</option>`).join('')}</select><button data-rm="${i}" aria-label="Remove ${esc(t)}">×</button></span>`).join('')+(p.tracks.length<12?'<button id="addtrk">Add track</button>':'');
+ let at=0;$('secs').innerHTML=p.secs.map((s,j)=>{const h=`<div class="sec" data-j="${j}"><div class="top"><span>${j+1}</span><input id="sn${j}" data-f="n" value="${esc(s.n)}" maxlength="30" aria-label="Section ${j+1} name"><span>Bar ${at+1}, ${mmss(secsOf(at))}</span></div>
+<div class="row"><button data-a="-" aria-label="4 bars shorter">–4</button><input class="bars" id="sb${j}" data-f="b" inputmode="numeric" value="${s.b}" aria-label="Bars in section ${j+1}"><button data-a="+" aria-label="4 bars longer">+4</button><span>bars</span><button data-a="u" aria-label="Move earlier">&lt;</button><button data-a="d" aria-label="Move later">&gt;</button><button data-a="c">Copy</button><button data-a="x">Remove</button></div>
+<div class="chips">${p.tracks.map((t,i)=>`<button class="k${i}" id="k${j}-${i}" data-k="${i}" aria-pressed="${!!s.on[i]}">${esc(t)}</button>`).join('')}</div>
+<input id="so${j}" data-f="o" value="${esc(s.o)}" maxlength="90" placeholder="Reminder, e.g. push the delay" aria-label="Reminder for section ${j+1}"></div>`;at+=s.b;return h}).join('')}
+const redraw=()=>{const a=document.activeElement?.id;plan();if(a)$(a)?.focus({preventScroll:true})};
+const edit=f=>{mark();f(P());redraw()},hand=f=>edit(p=>{p.auto=false;f(p)});
+$('tpls').innerHTML=TPL.map((t,i)=>`<button data-t="${i}">${t[0]}<small>${i===TPL.length-1?'No tracks set, 16-bar phrases':t[1]+' BPM, '+sum(make(t).secs)+' bars'}</small></button>`).join('');
+$('tpls').onclick=e=>{const b=e.target.closest('button');if(b)edit(p=>{const n=make(TPL[b.dataset.t]),own=!TPL.some(t=>t[0]===p.name);Object.assign(p,n,{id:p.id,t:0,name:own?p.name:n.name,mode:p.mode})})};
+const reshape=f=>edit(p=>{const t=p.mode==='time'&&p.t?Math.round(p.t*p.bpm/240/8)*8:sum(p.secs);f(p.gen,p);p.auto=true;p.secs=shapeIt(p,t)});
+const drawShape=()=>{const g=P().gen;$('styles').innerHTML=Object.entries(STY).map(([k,v])=>`<button id="y-${k}" aria-pressed="${k===g.style}">${v.n}</button>`).join('');
+ $('shapes').innerHTML=Object.entries(SHP).map(([k,v])=>`<button id="s-${k}" aria-pressed="${k===g.shape&&P().auto}">${v}</button>`).join('');
+ const cnt=['waves','builds','steps'].includes(g.shape),dk=g.shape==='drop',pk=dk?g.drops===1:['arch','plateau','valley','steps'].includes(g.shape)&&!cnt;$('pkl').textContent=cnt?{waves:'Swells',builds:'Builds',steps:'Steps'}[g.shape]:dk?'Drop lands at':g.shape==='valley'?'Low point at':'Peak at';$('pkv').textContent=cnt?g.count:g.peak+'%';
+ for(const i of['pkl','pk-','pkv','pk+'])$(i).hidden=!cnt&&!pk;for(const i of['dkl','dk-','dkv','dk+'])$(i).hidden=!dk;$('dkv').textContent=g.drops;drawCurve()};
+const drawCurve=()=>{const g=P().gen,c=$('curve'),w=c.clientWidth||600,H=146,y=v=>H-6-v*(H-22),u=g.shape==='user';c.setAttribute('viewBox',`0 0 ${w} ${H}`);c.classList.toggle('fix',!u);
+ let d=`M0 ${H}`;for(let i=0;i<=200;i++)d+=`L${(i/200*w).toFixed(1)} ${y(Math.min(1,Math.max(0,curve(g,i/200)))).toFixed(1)}`;
+ c.innerHTML=`<path d="${d}L${w} ${H}Z"/>`+(u?g.pts.map((v,i)=>`<circle id="c${i}" tabindex="0" role="slider" aria-label="Energy point ${i+1}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}" cx="${14+i/7*(w-28)}" cy="${y(v/100)}" r="12"/>`).join(''):'')};
+$('styles').onclick=e=>{const k=e.target.id?.slice(2);if(STY[k])reshape((g,p)=>{if([...Object.values(STY).map(x=>x.bpm),...TPL.map(x=>x[1])].includes(p.bpm))p.bpm=STY[k].bpm;g.style=k})};
+$('shapes').onclick=e=>{const k=e.target.id?.slice(2);if(SHP[k])reshape(g=>{g.shape=k;if(k==='drop')g.peak=Math.min(80,Math.max(30,g.peak));if(k==='steps'&&g.count<3)g.count=4})};
+for(const[i,d]of[['pk-',-1],['pk+',1]])$(i).onclick=()=>reshape(g=>{if(['waves','builds','steps'].includes(g.shape))g.count=Math.min(8,Math.max(2,g.count+d));else{const o=g.shape==='drop';g.peak=Math.min(o?80:90,Math.max(o?30:10,g.peak+d*10))}});
+for(const[i,d]of[['dk-',-1],['dk+',1]])$(i).onclick=()=>reshape(g=>g.drops=Math.min(3,Math.max(1,g.drops+d)));
+$('roll').onclick=()=>reshape(g=>g.seed++);
+let dr=-1;$('curve').addEventListener('pointerdown',e=>{if(P().gen.shape!=='user')return;mark();const b=$('curve').getBoundingClientRect();dr=Math.round((e.clientX-b.left-14)/(b.width-28)*7);dr=Math.min(7,Math.max(0,dr));$('curve').setPointerCapture(e.pointerId);move(e)});
+const move=e=>{if(dr<0)return;const b=$('curve').getBoundingClientRect();P().gen.pts[dr]=Math.round(Math.min(100,Math.max(0,(b.bottom-8-e.clientY)/(b.height-24)*100)));drawCurve()};
+$('curve').addEventListener('pointermove',move);for(const x of['pointerup','pointercancel'])$('curve').addEventListener(x,()=>{if(dr<0)return;dr=-1;const p=P();p.auto=true;p.secs=shapeIt(p,sum(p.secs));redraw()});
+$('curve').addEventListener('keydown',e=>{const d={ArrowUp:5,ArrowDown:-5}[e.key],i=e.target.id;if(d&&/^c\d$/.test(i)){e.preventDefault();reshape(g=>g.pts[i[1]]=Math.min(100,Math.max(0,g.pts[i[1]]+d)));$(i).focus()}});
+addEventListener('resize',()=>{if(view==='plan')drawCurve()});
+$('pname').oninput=e=>{P().name=e.target.value;$('pieces').options[D.cur].text=e.target.value||'Untitled';save()};
+$('pbpm').onchange=e=>{const v=parseFloat(e.target.value.replace(',','.'));if(v)edit(p=>{const t=p.t||secsOf(sum(p.secs));p.bpm=Math.min(240,Math.max(40,v));if(p.mode==='time')setLen(Math.round(t*p.bpm/240/8)*8)});e.target.value=P().bpm};
+$('mode').onchange=e=>edit(p=>{p.mode=e.target.value;p.t=0});
+$('pbars').onchange=e=>{const v=parseInt(e.target.value);if(v>0)edit(p=>{p.t=0;setLen(Math.min(v,4000))});e.target.value=sum(P().secs)};
+$('ptime').onchange=e=>{const v=Math.min(readTime(e.target.value),14400);if(v)edit(p=>{p.t=v;setLen(Math.round(v*p.bpm/240/8)*8)});e.target.value=mmss(secsOf(sum(P().secs)))};
+$('tl1').onclick=e=>{const c=e.target.dataset.c;if(c){const[j,i]=c.split(',');hand(p=>p.secs[j].on[i]^=1);document.querySelector(`#tl1 [data-c="${c}"]`).focus({preventScroll:true})}};
+$('trks').onclick=e=>{const r=e.target.dataset.rm;if(r!=null)edit(p=>{p.tracks.splice(r,1);p.roles.splice(r,1);p.secs.forEach(s=>s.on.splice(r,1))});
+ else if(e.target.id==='addtrk'){edit(p=>{p.tracks.push('Track '+(p.tracks.length+1));p.roles.push('perc');p.secs.forEach(s=>s.on.push(0));if(p.auto)setLen(sum(p.secs))});$('t'+(P().tracks.length-1)).select()}};
+$('trks').onchange=e=>edit(p=>{const i=e.target.id.slice(1);if(e.target.id[0]==='r')p.roles[i]=e.target.value;else{const old=p.tracks[i],n=e.target.value.trim()||'Track';if(p.roles[i]===guess(old))p.roles[i]=guess(n);p.tracks[i]=n}if(p.auto)setLen(sum(p.secs))});
+$('secs').onclick=e=>{const c=e.target.closest('.sec'),d=e.target.dataset;if(!c)return;const j=+c.dataset.j;
+ if(d.k!=null)hand(p=>p.secs[j].on[d.k]^=1);
+ else if(d.a)hand(({secs:s})=>{if(d.a==='-')s[j].b=Math.max(1,s[j].b-4);if(d.a==='+')s[j].b+=4;if(d.a==='c')s.splice(j+1,0,structuredClone(s[j]));if(d.a==='x'&&s.length>1)s.splice(j,1);
+  const k=j+(d.a==='u'?-1:d.a==='d'?1:0);if(k!==j&&s[k])[s[j],s[k]]=[s[k],s[j]]})};
+$('secs').onchange=e=>{const f=e.target.dataset.f,j=e.target.closest('.sec')?.dataset.j;if(f)hand(p=>p.secs[j][f]=f==='b'?Math.min(512,Math.max(1,parseInt(e.target.value)||p.secs[j].b)):e.target.value)};
+$('addsec').onclick=()=>hand(p=>{const l=structuredClone(p.secs.at(-1));l.n='New section';l.o='';l.b=16;p.secs.push(l)});
+$('pieces').onchange=e=>{D.cur=+e.target.value;e.target.blur();plan()};
+$('new').onclick=()=>{mark();D.pieces.push(fresh0('New piece'));D.cur=D.pieces.length-1;plan();$('pname').select()};
+$('copy').onclick=()=>{mark();const c=structuredClone(P());c.id=uid();c.name=(c.name+' copy').slice(0,40);D.pieces.push(c);D.cur=D.pieces.length-1;plan()};
+$('del').onclick=()=>{if(D.pieces.length<2)return;mark();D.pieces.splice(D.cur,1);D.cur=Math.max(0,D.cur-1);plan()};
+$('undo').onclick=()=>{const h=hist.pop();if(h){const w=D.warn,o=D.port;D=JSON.parse(h);D.warn=w;D.port=o;plan()}};
+$('share').onclick=()=>{$('code').value=JSON.stringify(P());$('smsg').textContent='';$('sdlg').showModal()};
+$('docopy').onclick=()=>navigator.clipboard.writeText($('code').value).then(()=>$('smsg').textContent='Copied.',()=>{$('code').select();$('smsg').textContent='Copying was blocked. The text is selected, so copy it by hand.'});
+$('load').onclick=()=>{try{const p=clean(JSON.parse($('code').value));mark();D.pieces.push(p);D.cur=D.pieces.length-1;plan();$('smsg').textContent='Loaded “'+p.name+'”.'}catch{$('smsg').textContent='That text is not a complete plan. Copy it again from the other device.'}};
+// ---------- Performance. A live copy of the plan, so changes on the fly never touch the saved one
+const R={secs:[],tracks:[],run:false,base:0,at:0,off:0,bpm:120,ov:{}};
+let view='plan',ext=false,ticks=0,last=0,times=[],source=null,choice='',access=null,sync=null,msg='',msgUntil=0,lock=null,shown='',tlk='';
+const pos=()=>ext?Math.max(0,ticks/24):R.run?R.base+(now()-R.at)*R.bpm/60000:R.base;
+const rel=()=>Math.max(0,pos()-R.off);
+const rebase=()=>{R.base=pos();R.at=now()};
+const tell=(t,ms=5000)=>{msg=t;msgUntil=now()+ms};
+function reset(){R.secs=structuredClone(P().secs);R.tracks=[...P().tracks];R.ov={};R.base=0;R.off=0;R.at=now();if(now()-last>700)R.bpm=P().bpm;tlk=''}
+function find(b){let a=0;for(let i=0;i<R.secs.length;i++){if(b<a+R.secs[i].b)return{i,a};a+=R.secs[i].b}return{i:R.secs.length,a}}
+const here=()=>find(Math.floor(rel()/4+1e-6));
+function show(v){if(v==='play'&&!R.run)reset();view=v;$('plan').hidden=v!=='plan';$('play').hidden=v!=='play';shown='';if(v==='plan'){document.body.classList.remove('lead');plan()}scrollTo(0,0)}
+$('toplay').onclick=()=>show('play');$('toplan').onclick=()=>show('plan');
+async function awake(){try{lock=await navigator.wakeLock.request('screen')}catch{}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&R.run)awake()});
+function begin(){R.run=false;ext=false;if(view!=='play'){document.querySelectorAll('dialog[open]').forEach(d=>d.close());show('play')}else reset();scrollTo(0,0);R.run=true;R.at=now();sync=0;awake()}
+function stop(){rebase();ext=false;R.run=false;lock?.release?.().catch(()=>{});lock=null;tell('Stopped. Start goes back to bar 1.',4000)}
+function setBpm(v){v=Math.round(Math.min(240,Math.max(40,v))*10)/10;if(!v)return;rebase();R.bpm=v;P().bpm=v;sync=null;save()}
+const bar0=()=>Math.round((pos()-R.off)/4);
+function theOne(){if(!R.run)return;const p=pos();
+ if(ext){const n=bar0()*4;R.off=Math.round(p)-n}else{R.off=p-bar0()*4;const T=sync==null?0:Math.round((p-sync)/4)*4,d=sync==null?0:p-sync-T;
+  if(T>=16&&Math.abs(d)<1){setBpm(R.bpm*T/(T+d));tell('Lined up, tempo now '+R.bpm.toFixed(1));sync=pos();return}sync=p}
+ tell('Lined up')}
+const goto=b=>{R.off+=(bar0()-b)*4};
+const shift=n=>{if(R.run)R.off=Math.min(R.off-n*4,pos())};
+function stay(){const{i}=here();if(!R.secs[i])return;R.secs[i].b+=8;tlk='';tell('Staying 8 more bars')}
+function soon(){const{i,a}=here(),s=R.secs[i];if(!s)return;const n=Math.ceil((Math.floor(rel()/4+1e-6)-a+1)/4)*4;if(n<s.b){s.b=n;tlk='';tell('Change moved to the next 4-bar line')}else tell('The change is already at the next 4-bar line')}
+function skip(){if(!R.run)return;const b=bar0(),{i,a}=find(Math.max(0,b)),h=here();
+ if(i>h.i)return tell('That change has just happened');const s=R.secs[i];if(!s)return;const len=b-a;if(len>0){s.b=len;tlk=''}else goto(a+s.b);tell('Moved on')}
+function redo(){if(!R.run)return;const{a}=here();goto(a);tell('Section restarted')}
+function part(t){if(t>=R.tracks.length)return;if(!R.run)return tell('Set tracks in Edit plan, or press Start to change them live');const k=here().i+1;if(!R.secs[k])return tell('This is the last section');
+ const o=R.ov[t];if(o&&o.k===k){o.old.forEach((v,j)=>R.secs[k+j].on[t]=v);delete R.ov[t]}
+ else{const old=[],v=R.secs[k].on[t];for(let j=k;j<R.secs.length&&R.secs[j].on[t]===v;j++){old.push(v);R.secs[j].on[t]=v?0:1}R.ov[t]={k,old}}tlk=''}
+const taps=[];
+function tap(){if(ext)return tell('Tempo is coming from MIDI clock');const t=now();if(t-taps.at(-1)>2000)taps.length=0;taps.push(t);if(taps.length>9)taps.shift();
+ if(taps.length>3)setBpm(60000*(taps.length-1)/(t-taps[0]));else tell('Keep tapping')}
+function onMidi(e){const b=e.data[0];if(b<0xf2||b===0xfe)return;const id=e.currentTarget.id,t=now();
+ if(choice&&id!==choice)return;
+ if(b===0xf8||b===0xfa){if(source&&source!==id&&t-last<2000)return;source=id}else if(source&&source!==id)return;
+ if(b===0xf8){if(t-last>500)times=[];last=t;times.push(t);if(times.length>97)times.shift();
+  if(times.length>24&&t-times[0]>200){const v=60000*(times.length-1)/24/(t-times[0]);if(Math.abs(v-R.bpm)>.04){if(!ext)rebase();R.bpm=Math.round(v*10)/10}}
+  if(R.run){if(ext)ticks++;else{const q=pos();ticks=Math.round(q*24);ext=true;R.off=Math.round(R.off*24)/24}}}
+ else if(b===0xfa){last=t;begin();ext=true;ticks=-1}
+ else if(b===0xfb){if(!R.run){if(view!=='play')show('play');ticks=Math.round(R.base*24)-1;R.run=true;ext=true;last=t;awake()}}
+ else if(b===0xfc){if(R.run)stop()}
+ else if(b===0xf2){const q=(e.data[1]+e.data[2]*128)/4;R.off=0;R.base=q;R.at=t;if(ext)ticks=Math.round(q*24)-1}}
+function wire(){const l=[...access.inputs.values()];l.forEach(i=>i.onmidimessage=onMidi);
+ const s=$('inputs');s.replaceChildren(new Option('Whichever sends clock',''),...l.map(i=>new Option(i.name||'MIDI input',i.id)));const want=l.find(i=>i.name===D.port);if(want&&!choice)choice=want.id;if(choice&&!l.some(i=>i.id===choice))choice='';s.value=choice;s.hidden=!l.length;
+ $('mtext').textContent=l.length?'Ready. Turn on clock and transport send on your hardware, then press play there. The guide starts at bar 1 with it.':'No MIDI input found yet. Plug in your interface or USB gear and it will show up here.'}
+$('midi').onclick=async()=>{$('mdlg').showModal();if(access)return wire();$('mtext').textContent='Asking the browser for MIDI access…';
+ try{if(!navigator.requestMIDIAccess)throw 0;access=await navigator.requestMIDIAccess();access.onstatechange=wire;wire()}
+ catch{$('mtext').textContent='MIDI is not available here. It is blocked inside Claude, and iPhone browsers do not offer it. Open Sinopia on its own in Chrome or Edge and allow MIDI when asked. Tap tempo works everywhere.'}};
+$('inputs').onchange=e=>{choice=e.target.value;source=null;D.port=access.inputs.get(choice)?.name||'';save()};
+navigator.permissions?.query({name:'midi'}).then(async q=>{if(q.state==='granted'&&!access){access=await navigator.requestMIDIAccess();access.onstatechange=wire;wire()}}).catch(()=>{});
+function diff(a,b){const all=b&&b.on.length>2&&b.on.every(Boolean);const f=(x,y)=>R.tracks.filter((_,i)=>(x?.on[i]||0)&&!(y?.on[i]||0));const add=f(b,a);return{in:all&&add.length>2?['Everything']:add,out:f(a,b)}}
+const chips=a=>a.map(x=>{const i=R.tracks.indexOf(x);return`<b class="${i<0?'all':'k'+i}">${esc(x)}</b>`}).join('');
+const actHtml=d=>(d.in.length?`<div class="in"><em>In</em>${chips(d.in)}</div>`:'')+(d.out.length?`<div class="out"><em>Out</em>${chips(d.out)}</div>`:'');
+const actText=d=>[d.in.length?d.in.join(', ')+' in':'',d.out.length?d.out.join(', ')+' out':''].filter(Boolean).join('. ');
+function frame(){requestAnimationFrame(frame);
+ if(ext&&now()-last>700){R.base=ticks/24;R.at=last;ext=false;sync=null;tell('Clock lost, holding the last tempo',8000)}
+ if(view!=='play')return;
+ const r=rel(),b=Math.floor(r/4+1e-6),beat=Math.min(3,Math.floor(r-b*4+1e-6)),{i,a}=find(b),tot=sum(R.secs),live=now()-last<700;
+ const key=tot+JSON.stringify(R.secs);if(tlk!==key){tlk=key;timeline($('tl2'),R.secs,R.tracks,false);$('tl2').insertAdjacentHTML('beforeend','<div id="head"></div>');
+  $('parts').innerHTML=R.tracks.map((t,j)=>`<button class="part k${j}" data-p="${j}"><span>${esc(t)}</span><small></small></button>`).join('');shown=''}
+ $('head').style.left=`calc(var(--n) + (100% - var(--n)) * ${Math.min(1,r/4/tot)})`;
+ const say=now()<msgUntil?msg:'',k=[R.run,b,beat,R.bpm,D.warn,say,live,ext].join();if(k===shown)return;shown=k;
+ const s=R.secs[i],n=R.secs[i+1],left=s?a+s.b-b:0,over=!s,idle=!R.run&&r===0;
+ document.body.classList.toggle('lead',R.run&&!over&&left<=D.warn);
+ const beats=R.run&&left===1;$('big').textContent=over?'End':beats?4-beat:left;
+ $('unit').textContent=over?'':(beats?(beat===3?'beat':'beats'):left===1?'bar':'bars')+'\nto go';
+ const d=idle?diff(null,s):over?{in:[],out:[]}:diff(s,n);
+ $('lab').textContent=idle?'Start with':over?'':n?'Next: '+n.n:'Next: the end';
+ const h=over?'Piece finished':actHtml(d)||(n?'Keep going':'Finish');if($('acts').innerHTML!==h)$('acts').innerHTML=h;
+ $('acts').className=d.in.length+d.out.length>4?'many':'';
+ $('note').textContent=(idle?s:n)?.o||'';
+ const fresh=R.run&&s&&b-a<2,was=fresh?actText(diff(R.secs[i-1],s)):'';
+ $('nowbar').className=fresh?'fresh':'';$('nowbar').textContent=over?'Let the tails ring out':'Now: '+s.n+(was&&was.toLowerCase()!==s.n.toLowerCase()?'. '+was:'')+(s.o&&!idle?'. '+s.o:'');
+ // bars up to the next change; long sections show the last stretch in 16s
+ const len=s?s.b:0,inb=b-a,win=len<=32?len:Math.min(len,16),from=len<=32?0:Math.max(0,len-16*Math.ceil((len-inb)/16)),cnt=len<=32?len:Math.min(16+Math.min(0,len-16*Math.ceil((len-inb)/16)),win);
+ $('grid').style.setProperty('--c',cnt>8?(innerWidth>900?16:8):Math.max(cnt,4));
+ $('grid').innerHTML=Array.from({length:cnt},(_,q)=>{const x=from+q;return`<div class="bar k${(x>>2)%4}${x<inb?' past':''}${x>inb&&x>=len-D.warn?' pre':''}">${[0,1,2,3].map(y=>`<i class="${R.run&&x===inb&&y<=beat?'on':''}"></i>`).join('')}</div>`}).join('');
+ $('where').textContent=over?P().name:`Section ${i+1} of ${R.secs.length}, bar ${b+1} of ${tot}`;
+ $('clock').textContent=`${mmss(Math.floor(r*60/R.bpm))} of ${mmss(tot*240/R.bpm)}`;
+ $('src').textContent=ext?'Following MIDI clock':live?'MIDI clock ready':'Own tempo';
+ [...$('parts').children].forEach((e,t)=>{const on=s?.on[t],ch=!!n&&!!s&&n.on[t]!==on;e.className='part k'+t+(on?' on':'')+(ch?' armed':'');
+  let w=left,q=i;while(R.secs[q+1]&&R.secs[q+1].on[t]===on)w+=R.secs[++q].b;
+  e.lastChild.textContent=!s?'':R.secs[q+1]?(on?'Out: ':'In: ')+pl(w,'bar'):on?'To the end':'Done'});
+ document.querySelectorAll('#tl2 [data-c]').forEach(e=>e.classList.toggle('past',+e.dataset.c.split(',')[0]<i));
+ $('say').textContent=say;$('run').textContent=R.run?'Stop':'Start';$('bpm').disabled=ext;if(document.activeElement!==$('bpm'))$('bpm').value=R.bpm.toFixed(1)}
+const toggle=()=>R.run?stop():begin();
+$('parts').onclick=e=>{const b=e.target.closest('.part');if(b)part(+b.dataset.p)};
+for(const[i,f]of Object.entries({run:toggle,one:theOne,stay,soon,skip,redo,back:()=>shift(-1),fwd:()=>shift(1),slow:()=>ext||setBpm(R.bpm-.1),fast:()=>ext||setBpm(R.bpm+.1)}))$(i).onclick=f;
+$('tap').addEventListener('pointerdown',tap);$('tap').onclick=e=>{if(!e.detail)tap()};
+$('bpm').onchange=e=>{setBpm(parseFloat(e.target.value.replace(',','.'))||R.bpm);e.target.blur();shown=''};
+$('full').onclick=()=>{const d=document;(d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen?.()??Promise.reject()).catch(()=>tell('Full screen is not available here'))};
+$('help').onclick=()=>{$('warn').value=D.warn;$('dlg').showModal()};$('warn').onchange=e=>{D.warn=+e.target.value;save()};
+addEventListener('resize',()=>{shown=tlk=''});
+addEventListener('keydown',e=>{if(view!=='play'||e.repeat||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]')||/INPUT|SELECT/.test(e.target.tagName))return;
+ const k=e.key.toLowerCase(),f={' ':toggle,t:tap,d:theOne,s:stay,c:soon,n:skip,arrowleft:()=>shift(-1),arrowright:()=>shift(1)}[k];
+ if(f){e.preventDefault();f()}else if(/^[1-9]$/.test(k))part(k-1)});
+addEventListener('keyup',e=>{if(view==='play'&&e.key===' '&&e.target.tagName==='BUTTON'&&!document.querySelector('dialog[open]'))e.preventDefault()});
+const h=window.claude?.hot;h?.snapshot?.(()=>({D,view,R:{...R,base:pos(),at:now()}}));
+const start=d=>{if(d?.D){D=d.D;D.pieces.forEach(p=>p.gen=cleanGen(p.gen));Object.assign(R,d.R);view=d.view}plan();if(view==='play'){$('plan').hidden=true;$('play').hidden=false}frame()};
+h?.ready?h.ready(start):start(h?.data);
+}
+</script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+</body>
+</html>
