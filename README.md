@@ -1,18 +1,18 @@
-# Sinopia
+# Spalla
 
 **Plan a hardware jam, then follow a big countdown to every move.**
 
-A sinopia is the drawing under a mosaic that shows where each tile goes. This one is for live sets: it tells you when
+*Spalla* is Italian for shoulder, and on stage it is the partner who sets up the lead. This one is for live sets: it tells you when
 to bring in the kick, when to drop the bass and when everything comes back, so you can stop counting bars.
 
-**[Open Sinopia](https://rastapopolix.github.io/sinopia/)**
+**[Open Spalla](https://rastapopolix.github.io/spalla/)**
 
 ![The performance screen, two bars before a drop](docs/drop.png)
 
 ## Plan
 
 - Set the length in bars or minutes, the tempo, and up to 12 tracks.
-- Pick a style (dub techno, ambient dub, downbeat) and a shape. Sinopia works out the entries, breakdowns and returns.
+- Pick a style (dub techno, ambient dub, downbeat) and a shape. Spalla works out the entries, breakdowns and returns.
 - Roll another version, draw your own energy curve, or start from one of eight templates.
 - Everything can be edited: tap the tiles, change section lengths, write your own reminders.
 
@@ -34,8 +34,8 @@ to bring in the kick, when to drop the bass and when everything comes back, so y
 
 ## Sync
 
-**MIDI clock:** open Sinopia in Chrome or Edge on a computer, or Chrome on Android. Press **MIDI clock** on the
-performance screen, allow access, and pick the port your clock arrives on. Press play on your hardware and Sinopia starts
+**MIDI clock:** open Spalla in Chrome or Edge on a computer, or Chrome on Android. Press **MIDI clock** on the
+performance screen, allow access, and pick the port your clock arrives on. Press play on your hardware and Spalla starts
 at bar 1. It follows Start, Stop, Continue and Song Position. If the clock drops out, it carries on at the last tempo.
 
 **No MIDI:** tap the tempo and press Start on a downbeat. Press **The 1 is now** now and then to correct drift.
@@ -43,7 +43,7 @@ iPhone and iPad browsers have no MIDI, so use this there.
 
 ## Install
 
-In Chrome or Edge, use the install button in the address bar. Sinopia gets its own window and works offline.
+In Chrome or Edge, use the install button in the address bar. Spalla gets its own window and works offline.
 Plans are kept in your browser and are not sent anywhere. **Move to another device** copies one across as text.
 
 ## Develop
