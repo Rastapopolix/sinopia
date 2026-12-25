@@ -20,7 +20,7 @@ to bring in the kick, when to drop the bass and when everything comes back, so y
 
 ## Perform
 
-- A huge countdown to the next move, and what the move is. The screen turns yellow just before it.
+- A huge countdown to the next move, and what the move is. The top of the screen turns yellow just before it.
 - Stay 8 more bars, change sooner, jump ahead, or tap a track to add it to the next change. The saved plan is untouched.
 
 | Key | |
