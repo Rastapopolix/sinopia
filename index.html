@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sinopia</title>
+<title>Spalla</title>
 <meta name="claude:search" content="A planner and live guide for hardware jams. Pick a dub techno, ambient dub or downbeat style and an energy shape, set tempo and length in bars or minutes, and it arranges the track entries, breakdowns and returns, all editable. Then perform with a huge countdown to the next move, such as bass in or kick out, following MIDI clock or tap tempo. Black screen, pixel type and a colour per track, like Tessera's MOSAIC palette; the top of the screen turns yellow before a change. Also called Jam phrase counter. Like an arrangement view, cue sheet or visual metronome.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
@@ -69,7 +69,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 @media(max-width:600px){.tl{--n:80px}.hd .st>*{font-size:13px;padding-left:1px}}
 </style>
 <main id="plan">
-<header><h1 class="brand"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ffd020" d="M1 1h4v4h-4z"/><path fill="#88c0ff" d="M6 1h4v4h-4z"/><path fill="#ff58b0" d="M11 1h4v4h-4z"/><path fill="#60ff80" d="M1 6h4v4h-4z"/><path fill="#ff9028" d="M6 6h4v4h-4z"/><path fill="none" stroke="#cb410b" d="M11.5 6.5h3v3h-3z"/><path fill="#c096ff" d="M1 11h4v4h-4z"/><path fill="none" stroke="#cb410b" d="M6.5 11.5h3v3h-3z"/><path fill="none" stroke="#cb410b" d="M11.5 11.5h3v3h-3z"/></svg>Sinopia</h1><div class="row"><button id="toplay" class="go">Go to performance</button></div></header>
+<header><h1 class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ffd020" d="M2 2h12v4H6v20h8v4H2z"/><path fill="#ff7064" d="M18 2h12v28H18v-2h10V4H18z"/><path fill="#88c0ff" d="M10 10h12v12H10z"/></svg>Spalla</h1><div class="row"><button id="toplay" class="go">Go to performance</button></div></header>
 <section class="row" aria-label="Pieces"><select id="pieces" aria-label="Saved pieces"></select><button id="new">New piece</button><button id="copy">Duplicate</button><button id="del">Delete</button><button id="undo">Undo</button><button id="share">Move to another device</button></section>
 <section class="fields" aria-label="Piece">
 <label>Name<input id="pname" maxlength="40"></label><label>BPM<input id="pbpm" class="num" inputmode="decimal"></label>
@@ -98,12 +98,12 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 <section style="display:grid;gap:10px"><h2>Sections</h2><div id="secs"></div><div class="row"><button id="addsec">Add section</button></div></section>
 <!-- the row of projects: the same on every project's page, from Tessera's site (tessera web/family/family.js); the links show if it can't load -->
 <section aria-labelledby="family" style="display:grid;gap:10px"><h2 id="family">The whole family</h2>
-<div data-family="sinopia"><p><a href="https://rastapopolix.github.io/tessera/">Tessera</a>, <a href="https://rastapopolix.github.io/soft-wax/">Soft Wax</a>, <a href="https://rastapopolix.github.io/reel/">Reel</a>, <a href="https://rastapopolix.github.io/rinse/">Rinse</a>, <a href="https://rastapopolix.github.io/insular/">Insular</a>, <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>.</p></div>
+<div data-family="spalla"><p><a href="https://rastapopolix.github.io/tessera/">Tessera</a>, <a href="https://rastapopolix.github.io/soft-wax/">Soft Wax</a>, <a href="https://rastapopolix.github.io/reel/">Reel</a>, <a href="https://rastapopolix.github.io/rinse/">Rinse</a>, <a href="https://rastapopolix.github.io/insular/">Insular</a>, <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>.</p></div>
 <script async src="https://rastapopolix.github.io/tessera/family/family.js"></script>
 </section>
 <footer class="by"><img src="docs/makers-mark.png" width="184" height="184" alt="A herdboy playing the flute rides an ox: the back half laid in coloured tiles, the front half still a red drawing">
-<div><h2>By Theo Dainis</h2><p>Part of the <a href="https://rastapopolix.github.io/tessera/">Tessera</a> family. Free and open source, GPL-3.0. <a href="https://github.com/Rastapopolix/sinopia">GitHub</a></p>
-<p>A sinopia is the red drawing under a mosaic that shows where each tile goes. The herdboy riding the ox home is my maker's mark; here he is half tiled, with the rest still to come. Your plans stay in this browser and are not sent anywhere.</p></div></footer>
+<div><h2>By Theo Dainis</h2><p>Part of the <a href="https://rastapopolix.github.io/tessera/">Tessera</a> family. Free and open source, GPL-3.0. <a href="https://github.com/Rastapopolix/spalla">GitHub</a></p>
+<p>Spalla is Italian for shoulder, and on stage it is the partner who sets up the lead. The herdboy riding the ox home is my maker's mark; here he is a mosaic half tiled, with the rest still a drawing. Your plans stay in this browser and are not sent anywhere.</p></div></footer>
 </main>
 <style>
 #play header{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:center}
@@ -455,7 +455,7 @@ function wire(){const l=[...access.inputs.values()];l.forEach(i=>i.onmidimessage
  $('mtext').textContent=l.length?'Ready. Turn on clock and transport send on your hardware, then press play there. The guide starts at bar 1 with it.':'No MIDI input found yet. Plug in your interface or USB gear and it will show up here.'}
 $('midi').onclick=async()=>{$('mdlg').showModal();if(access)return wire();$('mtext').textContent='Asking the browser for MIDI access…';
  try{if(!navigator.requestMIDIAccess)throw 0;access=await navigator.requestMIDIAccess();access.onstatechange=wire;wire()}
- catch{$('mtext').textContent='MIDI is not available here. It is blocked inside Claude, and iPhone browsers do not offer it. Open Sinopia on its own in Chrome or Edge and allow MIDI when asked. Tap tempo works everywhere.'}};
+ catch{$('mtext').textContent='MIDI is not available here. It is blocked inside Claude, and iPhone browsers do not offer it. Open Spalla on its own in Chrome or Edge and allow MIDI when asked. Tap tempo works everywhere.'}};
 $('inputs').onchange=e=>{choice=e.target.value;source=null;D.port=access.inputs.get(choice)?.name||'';save()};
 navigator.permissions?.query({name:'midi'}).then(async q=>{if(q.state==='granted'&&!access){access=await navigator.requestMIDIAccess();access.onstatechange=wire;wire()}}).catch(()=>{});
 function diff(a,b){const all=b&&b.on.length>2&&b.on.every(Boolean);const f=(x,y)=>R.tracks.filter((_,i)=>(x?.on[i]||0)&&!(y?.on[i]||0));const add=f(b,a);return{in:all&&add.length>2?['Everything']:add,out:f(a,b)}}
