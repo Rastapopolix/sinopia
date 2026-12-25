@@ -11,23 +11,27 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#000000">
 <meta name="description" content="Plan a hardware jam, then follow a big countdown to every move. Dub techno, ambient dub and downbeat. Follows MIDI clock.">
+<script>try{if(localStorage.getItem("spalla-theme")==="day")document.documentElement.className="day"}catch(e){}</script>
 <style>
 @font-face{font-family:"Tessera Mono";font-display:block;src:url(data:font/woff;base64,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) format("woff")}
 /* Tessera's MOSAIC inks first (yellow, blue, hot pink, green), then its other inks, one per track */
-:root{color-scheme:dark;--bg:#000;--ink:#ecc440;--text:#ddd6c4;--mid:#a39c8a;--line:#4d431f;--px:"Tessera Mono",ui-monospace,Consolas,monospace}
+:root{color-scheme:dark;--bg:#000;--on:#000;--hot:#f0f0f0;--ink:#ffd020;--fill:#8d762c;--text:#ddd6c4;--mid:#a39c8a;--line:#4d431f;--ms:#17150f;--mt:#0b0a07;--p:52%;--q:24%;--px:"Tessera Mono",ui-monospace,Consolas,monospace}
 .k0{--k:#ffd020}.k1{--k:#88c0ff}.k2{--k:#ff58b0}.k3{--k:#60ff80}.k4{--k:#ff9028}.k5{--k:#c096ff}.k6{--k:#40e0d0}.k7{--k:#ff7064}.k8{--k:#ffb0d8}.k9{--k:#f0f0f0}.k10{--k:#b4ff00}.k11{--k:#00e6ff}
+/* DAY: the plan on paper, in Tessera's paper inks. Only the plan: the performance screen is for a dark stage and stays black */
+:root.day{color-scheme:light;--bg:#ece4d0;--on:#ece4d0;--hot:#222222;--ink:#643c08;--fill:#a98f68;--text:#222222;--mid:#5e5545;--line:#c2b08e;--ms:#ece4d0;--mt:#ece4d0;--p:62%;--q:22%}
+.day .k0{--k:#643c08}.day .k1{--k:#1e328c}.day .k2{--k:#8c102e}.day .k3{--k:#105422}.day .k4{--k:#222222}.day .k5{--k:#642882}.day .k6{--k:#005054}.day .k7{--k:#8c102e}.day .k8{--k:#642882}.day .k9{--k:#222222}.day .k10{--k:#105422}.day .k11{--k:#005054}
 html,body{height:100%}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.25 var(--px);overflow-x:clip}
 /* Colour is rationed: a playing track is a dark tint, full strength means it is about to change */
-[class^=k],[class*=" k"]{--soft:color-mix(in oklab,var(--k) 52%,#17150f);--tint:color-mix(in oklab,var(--k) 24%,#0b0a07);--say:color-mix(in oklab,var(--k) 72%,#ddd6c4)}
+[class^=k],[class*=" k"]{--soft:color-mix(in oklab,var(--k) var(--p),var(--ms));--tint:color-mix(in oklab,var(--k) var(--q),var(--mt));--say:color-mix(in oklab,var(--k) 72%,var(--text))}
 button,select,input,textarea{font:inherit;color:inherit;background:transparent;border:2px solid var(--line);border-radius:0;min-height:44px;padding:6px 10px}
 button,select{cursor:pointer;touch-action:manipulation;text-transform:uppercase}
-select option{background:#000;color:#ffd020}
+select option{background:var(--bg);color:var(--ink)}
 button:disabled{opacity:.4;cursor:default}
-:is(button,select,input,textarea,circle):focus-visible{outline:2px solid #f0f0f0;outline-offset:2px}
-[aria-pressed=true],[aria-current=true],.go{background:var(--ink);border-color:var(--ink);color:#000}
+:is(button,select,input,textarea,circle):focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+[aria-pressed=true],[aria-current=true],.go{background:var(--ink);border-color:var(--ink);color:var(--on)}
 h1,h2{color:var(--ink);font-weight:400;margin:0;font-size:24px;line-height:1.15;text-transform:uppercase}
 #plan h2{border-bottom:2px dotted var(--line);padding-bottom:6px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -41,7 +45,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 <body>
 <style>
 #plan header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
-.brand{display:flex;align-items:center;gap:12px;font-size:32px}.brand svg{width:32px;height:32px;flex:none}
+.brand{display:flex;align-items:center;gap:12px;font-size:32px}.brand svg{width:32px;height:32px;flex:none}.day .brand .y{fill:#643c08}.day .brand .r{fill:#8c102e}.day .brand .b{fill:#1e328c}.by .lt,.day .by .dk{display:none}.day .by .lt{display:block}
 #tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px}
 #tpls button{text-align:left;padding:9px 12px}
 #tpls small{display:block;font-size:16px;margin-top:4px;color:var(--mid)}
@@ -50,26 +54,26 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 .num{width:96px;text-align:center}
 #total{font-size:24px;text-transform:uppercase;padding-bottom:9px}
 #shape{display:grid;gap:12px}#curve{width:100%;height:150px;border:2px solid var(--line);touch-action:none;display:block}
-#curve path{fill:#8d762c}#curve circle{fill:var(--ink);stroke:#000;stroke-width:3;cursor:ns-resize}#curve.fix{touch-action:auto}
+#curve path{fill:var(--fill)}#curve circle{fill:var(--ink);stroke:var(--bg);stroke-width:3;cursor:ns-resize}#curve.fix{touch-action:auto}
 /* The piece as a mosaic: a tile is 8 bars (more in a long piece), a dotted line is silence */
 .tl{position:relative;display:grid;gap:4px;--n:92px}
 .tl>div{display:grid;grid-template-columns:var(--n) minmax(0,1fr);align-items:center;color:var(--say,var(--mid))}
 .tl>div>span{overflow:hidden;white-space:nowrap;text-overflow:clip;padding-right:6px;text-transform:uppercase}
 .st{display:grid;height:26px}
 .st>*{border:0;min-height:0;padding:0;height:100%;background:radial-gradient(circle,var(--soft) 1.1px,transparent 1.5px) 0 50%/8px 8px repeat-x}
-.st>.on{background:linear-gradient(90deg,var(--soft) calc(100% - 3px),#000 0) 0 0/var(--t,100%) 100%}
-#tl1 button.st>*:hover,#tl1 .st>button:hover{box-shadow:inset 0 0 0 2px #f0f0f0}
+.st>.on{background:linear-gradient(90deg,var(--soft) calc(100% - 3px),var(--bg) 0) 0 0/var(--t,100%) 100%}
+#tl1 button.st>*:hover,#tl1 .st>button:hover{box-shadow:inset 0 0 0 2px var(--hot)}
 #tl2 .st{height:16px}#tl2 .hd .st{height:24px}#tl2 .past{opacity:.35}
 .hd .st>*{background:none;overflow:hidden;color:var(--mid);border-left:2px solid var(--line);padding-left:3px;line-height:26px}
-.en .st{height:36px!important;align-items:end}.en .st>i{background:#8d762c}
+.en .st{height:36px!important;align-items:end}.en .st>i{background:var(--fill)}
 #head{position:absolute;top:0;bottom:0;width:4px;background:#f0f0f0;pointer-events:none}
 .by{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;border-top:2px solid var(--line);margin-top:24px;padding:32px 0 16px}
-.by img{border:2px solid #cb410b;image-rendering:pixelated;flex:none}.by>div{flex:1 1 280px}
+.by img{border:2px solid var(--ink);image-rendering:pixelated;flex:none}.by>div{flex:1 1 280px}
 .by h2{font-size:16px;line-height:1;margin-bottom:8px}.by p{font:13px/22px ui-monospace,Menlo,Consolas,monospace;margin:0}.by p+p{margin-top:16px;max-width:48ch}.by a{color:var(--ink)}
 @media(max-width:600px){.tl{--n:80px}.hd .st>*{font-size:13px;padding-left:1px}}
 </style>
 <main id="plan">
-<header><h1 class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges"><path fill="#ffd020" d="M2 2h12v4H6v20h8v4H2z"/><path fill="#ff7064" d="M18 2h12v28H18v-2h10V4H18z"/><path fill="#88c0ff" d="M10 10h12v12H10z"/></svg>Spalla</h1><div class="row"><button id="toplay" class="go">Go to performance</button></div></header>
+<header><h1 class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges"><path class="y" fill="#ffd020" d="M2 2h12v4H6v20h8v4H2z"/><path class="r" fill="#ff7064" d="M18 2h12v28H18v-2h10V4H18z"/><path class="b" fill="#88c0ff" d="M10 10h12v12H10z"/></svg>Spalla</h1><div class="row"><button id="theme" aria-label="Day or night plan">Day</button><button id="toplay" class="go">Go to performance</button></div></header>
 <section class="row" aria-label="Pieces"><select id="pieces" aria-label="Saved pieces"></select><button id="new">New piece</button><button id="copy">Duplicate</button><button id="del">Delete</button><button id="undo">Undo</button><button id="share">Move to another device</button></section>
 <section class="fields" aria-label="Piece">
 <label>Name<input id="pname" maxlength="40"></label><label>BPM<input id="pbpm" class="num" inputmode="decimal"></label>
@@ -101,7 +105,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 <div data-family="spalla"><p><a href="https://rastapopolix.github.io/tessera/">Tessera</a>, <a href="https://rastapopolix.github.io/soft-wax/">Soft Wax</a>, <a href="https://rastapopolix.github.io/reel/">Reel</a>, <a href="https://rastapopolix.github.io/rinse/">Rinse</a>, <a href="https://rastapopolix.github.io/insular/">Insular</a>, <a href="https://rastapopolix.github.io/carpincho/">Carpincho</a>, <a href="https://rastapopolix.github.io/tessera/plugin/">Cosmati</a>.</p></div>
 <script async src="https://rastapopolix.github.io/tessera/family/family.js"></script>
 </section>
-<footer class="by"><img src="docs/makers-mark.png" width="184" height="184" alt="A herdboy playing the flute rides an ox: the back half laid in coloured tiles, the front half still a red drawing">
+<footer class="by"><img class="dk" src="docs/makers-mark.png" width="184" height="184" alt="A herdboy playing the flute rides an ox: the back half laid in coloured tiles, the front half still a red drawing"><img class="lt" src="docs/makers-mark-day.png" width="184" height="184" alt="A herdboy playing the flute rides an ox: the back half laid in coloured tiles, the front half still a red drawing">
 <div><h2>By Theo Dainis</h2><p>Part of the <a href="https://rastapopolix.github.io/tessera/">Tessera</a> family. Free and open source, GPL-3.0. <a href="https://github.com/Rastapopolix/spalla">GitHub</a></p>
 <p>Spalla is Italian for shoulder, and on stage it is the partner who sets up the lead. The herdboy riding the ox home is my maker's mark; here he is a mosaic half tiled, with the rest still a drawing. Your plans stay in this browser and are not sent anywhere.</p></div></footer>
 </main>
@@ -141,7 +145,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 #run{min-width:104px;font-size:24px}
 #say{min-height:1.25em;margin:0}
 @media(min-width:680px){#stage{grid-template-columns:auto minmax(0,1fr)}#big{font-size:min(44vh,22vw)}#num{min-width:36vw}#note{font-size:20px}}
-dialog{background:#000;color:var(--text);border:2px solid var(--ink);width:min(600px,calc(100vw - 32px));padding:18px}
+dialog{background:var(--bg);color:var(--text);border:2px solid var(--ink);width:min(600px,calc(100vw - 32px));padding:18px}
 dialog::backdrop{background:#000c}
 dialog p,dialog li{font:16px/1.5 system-ui,sans-serif;color:var(--text)}dialog ul{padding-left:20px}
 textarea{width:100%;height:120px;font:14px/1.4 ui-monospace,monospace;margin-bottom:10px}
@@ -415,7 +419,11 @@ const tell=(t,ms=5000)=>{msg=t;msgUntil=now()+ms};
 function reset(){R.secs=structuredClone(P().secs);R.tracks=[...P().tracks];R.ov={};R.base=0;R.off=0;R.at=now();if(now()-last>700)R.bpm=P().bpm;tlk=''}
 function find(b){let a=0;for(let i=0;i<R.secs.length;i++){if(b<a+R.secs[i].b)return{i,a};a+=R.secs[i].b}return{i:R.secs.length,a}}
 const here=()=>find(Math.floor(rel()/4+1e-6));
-function show(v){if(v==='play'&&!R.run)reset();view=v;$('plan').hidden=v!=='plan';$('play').hidden=v!=='play';shown='';if(v==='plan'){document.body.classList.remove('lead');plan()}scrollTo(0,0)}
+// Day is the plan's only: on the performance screen the page is black again
+let day=document.documentElement.className==='day';
+function light(){const on=day&&view==='plan';document.documentElement.classList.toggle('day',on);$('theme').textContent=day?'Night':'Day';document.querySelector('meta[name=theme-color]').content=on?'#ece4d0':'#000000'}
+$('theme').onclick=()=>{day=!day;try{localStorage.setItem('spalla-theme',day?'day':'night')}catch(e){}light()};light();
+function show(v){if(v==='play'&&!R.run)reset();view=v;light();$('plan').hidden=v!=='plan';$('play').hidden=v!=='play';shown='';if(v==='plan'){document.body.classList.remove('lead');plan()}scrollTo(0,0)}
 $('toplay').onclick=()=>show('play');$('toplan').onclick=()=>show('plan');
 async function awake(){try{lock=await navigator.wakeLock.request('screen')}catch{}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&R.run)awake()});
