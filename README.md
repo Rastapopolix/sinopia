@@ -18,6 +18,8 @@ to bring in the kick, when to drop the bass and when everything comes back, so y
 
 ![The arrangement as tiles, a colour per track](docs/plan.png)
 
+The plan can be black or, with **Day**, dark inks on paper. The performance screen is always black, for a dark stage.
+
 ## Perform
 
 - A huge countdown to the next move, and what the move is. The top of the screen turns yellow just before it.
