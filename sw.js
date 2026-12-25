@@ -1,6 +1,6 @@
 // Newest page when online, saved copy when offline or when the venue's Wi-Fi is slow
 const CACHE = 'sinopia-v1';
-const FILES = ['./', 'manifest.webmanifest', 'favicon.svg', 'favicon.ico', 'icon-192.png', 'icon-512.png'];
+const FILES = ['./', 'manifest.webmanifest', 'favicon.svg', 'favicon.ico', 'icon-192.png', 'icon-512.png', 'docs/makers-mark.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(ks => Promise.all(ks.filter(k => k.startsWith('sinopia-') && k !== CACHE).map(k => caches.delete(k))))

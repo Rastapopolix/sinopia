@@ -63,6 +63,9 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 .hd .st>*{background:none;overflow:hidden;color:var(--mid);border-left:2px solid var(--line);padding-left:3px;line-height:26px}
 .en .st{height:36px!important;align-items:end}.en .st>i{background:#8d762c}
 #head{position:absolute;top:0;bottom:0;width:4px;background:#f0f0f0;pointer-events:none}
+.by{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;border-top:2px solid var(--line);margin-top:24px;padding:32px 0 16px}
+.by img{border:2px solid #cb410b;image-rendering:pixelated;flex:none}.by>div{flex:1 1 280px}
+.by h2{font-size:16px;line-height:1;margin-bottom:8px}.by p{font:13px/22px ui-monospace,Menlo,Consolas,monospace;margin:0}.by p+p{margin-top:16px;max-width:48ch}.by a{color:var(--ink)}
 @media(max-width:600px){.tl{--n:80px}.hd .st>*{font-size:13px;padding-left:1px}}
 </style>
 <main id="plan">
@@ -93,6 +96,9 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 @media(max-width:480px){.sec .top{grid-template-columns:auto minmax(0,1fr)}.sec .top>span:last-child{grid-column:1/-1;text-align:left}}
 </style>
 <section style="display:grid;gap:10px"><h2>Sections</h2><div id="secs"></div><div class="row"><button id="addsec">Add section</button></div></section>
+<footer class="by"><img src="docs/makers-mark.png" width="184" height="184" alt="A herdboy playing the flute rides an ox: the back half laid in coloured tiles, the front half still a red drawing">
+<div><h2>By Theo Dainis</h2><p>Part of the <a href="https://rastapopolix.github.io/tessera/">Tessera</a> family. Free and open source, GPL-3.0. <a href="https://github.com/Rastapopolix/sinopia">GitHub</a></p>
+<p>A sinopia is the red drawing under a mosaic that shows where each tile goes. The herdboy riding the ox home is my maker's mark; here he is half tiled, with the rest still to come. Your plans stay in this browser and are not sent anywhere.</p></div></footer>
 </main>
 <style>
 #play header{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:center}
