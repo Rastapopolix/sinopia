@@ -12,8 +12,10 @@ to bring in the kick, when to drop the bass and when everything comes back, so y
 ## Plan
 
 - Set the length in bars or minutes, the tempo, and up to 12 tracks.
-- Pick a style (dub techno, ambient dub, downbeat) and a shape. Spalla works out the entries, breakdowns and returns.
-- Roll another version, draw your own energy curve, or start from one of eight templates.
+- Pick one of 32 styles, from house, techno, trance, breaks, garage and drum and bass to dub, hip hop, ambient and drone.
+  Each has its own tempo, order of entries, breakdowns and reminders.
+- Pick a shape. Spalla works out the entries, breakdowns and returns.
+- Roll another version, draw your own energy curve, or start from one of twelve templates.
 - Everything can be edited: tap the tiles, change section lengths, write your own reminders.
 
 ![The arrangement as tiles, a colour per track](docs/plan.png)

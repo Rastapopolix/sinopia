@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Spalla</title>
-<meta name="claude:search" content="A planner and live guide for hardware jams. Pick a dub techno, ambient dub or downbeat style and an energy shape, set tempo and length in bars or minutes, and it arranges the track entries, breakdowns and returns, all editable. Then perform with a huge countdown to the next move, such as bass in or kick out, following MIDI clock or tap tempo. Black screen, pixel type and a colour per track, like Tessera's MOSAIC palette; the top of the screen turns yellow before a change. Also called Jam phrase counter. Like an arrangement view, cue sheet or visual metronome.">
+<meta name="claude:search" content="A planner and live guide for hardware jams. Pick one of 32 electronic styles (house, techno, trance, drum and bass, garage, dub, hip hop, ambient and more) and an energy shape, set tempo and length in bars or minutes, and it arranges the track entries, breakdowns and returns, all editable. Then perform with a huge countdown to the next move, such as bass in or kick out, following MIDI clock or tap tempo. Black screen, pixel type and a colour per track, like Tessera's MOSAIC palette; the top of the screen turns yellow before a change. Also called Jam phrase counter. Like an arrangement view, cue sheet or visual metronome.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#000000">
-<meta name="description" content="Plan a hardware jam, then follow a big countdown to every move. Dub techno, ambient dub and downbeat. Follows MIDI clock.">
+<meta name="description" content="Plan a hardware jam, then follow a big countdown to every move. Styles from house, techno and drum and bass to dub and ambient. Follows MIDI clock.">
 <script>try{if(localStorage.getItem("spalla-theme")==="day")document.documentElement.className="day"}catch(e){}</script>
 <style>
 @font-face{font-family:"Tessera Mono";font-display:block;src:url(data:font/woff;base64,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) format("woff")}
@@ -48,6 +48,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 .brand{display:flex;align-items:center;gap:12px;font-size:32px}.brand svg{width:32px;height:32px;flex:none}.day .brand .y{fill:#643c08}.day .brand .r{fill:#8c102e}.day .brand .b{fill:#1e328c}.by .lt,.day .by .dk{display:none}.day .by .lt{display:block}
 #tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px}
 #tpls button{text-align:left;padding:9px 12px}
+#styles small{margin-left:10px;color:var(--mid)}#styles [aria-pressed=true] small{color:inherit}
 #tpls small{display:block;font-size:16px;margin-top:4px;color:var(--mid)}
 .fields{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}
 .fields label{display:grid;gap:5px;text-transform:uppercase}
@@ -81,7 +82,7 @@ main>header{border-bottom:2px solid var(--line);margin:0 -16px;padding:9px 16px;
 <label id="lb">Bars<input id="pbars" class="num" inputmode="numeric"></label><label id="lt">Minutes:seconds<input id="ptime" class="num"></label>
 <span id="total"></span></section>
 <section id="shape"><h2>Shape the piece</h2><p class="hint">Pick a style and a shape. It works out when each track enters, drops for a breakdown and returns, to fit your length. Every pick here rewrites the arrangement, and Undo brings the old one back.</p>
-<div class="row" id="styles"></div><div class="row" id="shapes"></div>
+<div class="row" id="groups" role="group" aria-label="Kind of music"></div><div class="row" id="styles" role="group" aria-label="Style"></div><div class="row" id="shapes"></div>
 <svg id="curve" role="group" aria-label="Energy over the piece"></svg>
 <div class="row"><span id="pkl"></span><button id="pk-" aria-label="Less">–</button><span id="pkv"></span><button id="pk+" aria-label="More">+</button><span id="dkl">Drops</span><button id="dk-" aria-label="Fewer drops">–</button><span id="dkv"></span><button id="dk+" aria-label="More drops">+</button><button id="roll">Roll another version</button></div></section>
 <section aria-label="Templates" style="display:grid;gap:8px"><h2>Or start from a set template</h2><div id="tpls"></div></section>
@@ -248,6 +249,45 @@ Bass back|16|KSHPBCF|
 Breakdown|8|BAF|
 Full again|16|KSHPBCAF|
 Echo out|8|CF|Catch the last hit in the delay`],
+['House: long blend',124,`Kick and hats|32|KHF|Easy to mix into
+Clap in|16|KSHF|
+Bass|32|KSHBF|
+Chords|32|KSHBCF|Bring them in filtered
+Breakdown|16|CAF|Open the chord filter
+Full groove|32|KSHPBCAF|
+Kick out|4|SHPBCF|
+Kick back|28|KSHPBCF|
+Chords out|16|KSHPB|
+Kick and hats|32|KHP|Leave room for the next one`,'house'],
+['Techno: peak hour',134,`Kick and rumble|16|KBF|
+Hats|32|KHBF|Ride the hats, not the volume
+Perc|32|KHPBF|
+Clap and stab|32|KSHPBC|
+Kick out|4|SHPBC|
+Kick back|28|KSHPBC|Push the drive on the stab
+Breakdown|16|CAF|Reverb on the whole mix
+Peak|64|KSHPBCF|
+Stab out|16|KSHPB|
+Outro|32|KHB|`,'techno'],
+['Drum and bass: two drops',174,`Pads and hats|32|HAF|
+Tease the break|16|SHPAF|Filtered, no sub
+Tension|8|HAF|Half a bar empty before the drop
+First drop|64|KSHPBF|
+Drums out|4|BCF|
+Drums back|28|KSHPBCF|
+Breakdown|32|CAF|
+Tension|8|HCAF|
+Second drop|64|KSHPBCF|Swap the bass line after 16
+Outro|32|KSHF|Bass out, let the break roll`,'dnb'],
+['Trance: one big breakdown',138,`Kick and perc|32|KHPF|
+Offbeat bass|32|KHPBF|
+Clap and stab|32|KSHPBC|Tease the melody, filtered
+Pads rise|16|KSHPBCA|
+Breakdown|32|CAF|Pads and melody, no drums
+Build|16|SHCAF|Snare roll, one beat of silence
+Peak|64|KSHPBCAF|Let the melody play right through
+Melody out|16|KSHPB|
+Outro|32|KHP|`,'trance'],
 ['Open jam: just count 16s',120,Array.from({length:8},(_,i)=>'Phrase '+(i+1)+'|16||').join('\n')]];
 const ROLES=['kick','snare','hats','perc','bass','chords','pad','lead','fx'];
 const guess=n=>{n=n.toLowerCase();for(const[k,x]of[['kick',/kick|\bbd\b/],['snare',/snare|clap|rim|\bsd\b/],['hats',/hat|ride|cymb|shaker/],['bass',/bass|sub/],['chords',/chord|stab|skank|keys|organ|rhodes/],['pad',/pad|drone|string/],['lead',/lead|mel|arp|vox|voc|horn|guitar/],['fx',/fx|noise|field|texture|crackle|rain|atmos/]])if(x.test(n))return k;return'perc'};
@@ -280,6 +320,46 @@ down:{n:'Downbeat',bpm:88,U:8,vary:[24,16,4],out:['kick+snare+hats','chords+pad'
  brk_n:['Echo the last snare into the gap','Bass and chords only, spring reverb','Filter the chords down, then up'],
  top_n:['Throw a snare into the delay','Mute the chords for a bar, then back','Let it nod, change little'],
  down_n:['Catch the last hit in the delay','Fade the drums under the echo','Crackle and chords to finish']}};
+// The other styles, a line each: key|name|group|BPM|phrase|stretch, its pieces, dropout (bars)|what drops out|base|changes to
+// its entries|breakdown;return;all in|the drop|the tension before it|reminders: building|breakdown|full|leaving
+const BASE={
+four:{up:{kick:0,fx:.08,hats:.14,snare:.24,bass:.32,perc:.42,chords:.52,pad:.68,lead:.78},brk:{chords:0,pad:0,fx:0,lead:.3,hats:.42,perc:.5,bass:.64,kick:9,snare:9},down:{kick:0,fx:0,hats:.16,perc:.3,snare:.42,bass:.5,chords:.62,pad:.72,lead:.8}},
+broken:{up:{fx:0,pad:.05,hats:.1,kick:.2,snare:.2,perc:.34,bass:.42,chords:.56,lead:.72},brk:{pad:0,chords:0,fx:0,lead:.3,hats:.42,bass:.6,perc:.5,kick:9,snare:9},down:{pad:0,fx:0,hats:.12,kick:.26,snare:.26,perc:.4,bass:.5,chords:.6,lead:.75}},
+slow:{up:STY.down.up,brk:STY.down.brk,down:STY.down.down},
+air:{up:{pad:0,fx:.1,chords:.3,bass:.48,lead:.6,perc:.76,hats:.88,kick:9,snare:9},brk:{pad:0,fx:0,chords:.3,bass:.6,lead:.5,perc:.8,hats:.9,kick:9,snare:9},down:{pad:0,fx:.08,chords:.34,bass:.5,lead:.62,perc:.78,hats:.9,kick:9,snare:9}}};
+`steppers|Steppers|Dub|140|8|32,32,4|bass;kick;chords|four|chords:.3,bass:.12,snare:.4|Bass and echo;Kick returns;Full weight|Kick on every beat, bass right up|Siren and echo up, stop dead on the last beat|Leave the offbeat clear for the skank;Echo one hit, not all of them;Bass first, everything else around it|Bass and echo only;Spring reverb on the last hit|Pull the bass for a bar, then slam it back;Throw a chord into the delay|Strip to kick and bass;Let the echo run out
+house|House|House|124|16|32,32,4|kick;bass;chords|four||Breakdown;Beat back;Full groove|Kick and bass together, chords wide open|Filter everything up, cut the last beat|Open the hats a little;Give each part a full phrase;Let the bass groove before adding more;Bring the chords in filtered|Chords alone, open the filter;Loop a half bar of chords, then a quarter|Drop the kick for one bar, then back;Swap the chord stab for the last phrase;Ride the open hats|Low-pass the chords;Leave kick and hats for the next track
+deep|Deep house|House|121|16|48,32,8|bass;kick;chords|four|chords:.2,bass:.26,snare:.5,pad:.5|Breakdown;Groove back;Deep in it|Bass back in, warm and low, no hurry|Close the filter slowly, open it on the one|Chords soft and filtered;Keep the hats behind the beat;Bass long and low, few notes;Shaker before the clap|Pad and chords, long reverb;Bass alone for eight bars|Change one chord and leave it;Open the chord filter by ear;Mute the hats for a phrase|Take the bass first;Chords and vinyl noise to finish
+techhouse|Tech house|House|127|16|32,32,4|bass;kick;perc|four|bass:.2,perc:.26,chords:.7|Breakdown;Bass back;Full roll|Bass and kick at once, dry and loud|Snare roll up, one beat of silence|Percussion loops, one at a time;Keep the bass short;Vocal chop every eight bars|Take the low end out, keep the percussion;Pitch a riser into the change|Mute the bass for two beats at the phrase end;Swap the percussion loop;Fill on the last bar|Bass out first, drums carry it;Percussion only, ready to mix
+progressive|Progressive house|House|123|16|48,32,8|kick;bass;hats|four|pad:.4,chords:.44,bass:.28|Breakdown;Lift off;Wide open|Everything returns, melody on top|Long filter rise, hold the last bar|One new layer each phrase;Automate slowly, over 16 bars;Pads low under the groove|Melody and pad alone;Let the reverb grow, then dry it up|Let the melody turn over twice;Open the hats wide|Take layers off in the order they came;End on the pad
+lofihouse|Lo-fi house|House|118|8|32,32,4|hats;kick;chords|four|chords:.12,pad:.4|Tape haze;Beat back;All of it, dusty|Drums back, slightly crushed|Slow the tape, then snap back|Saturate the drums;Detune the chords a touch;Keep the hats rough and loud|Chords through the tape, no drums;Noise up, highs down|Chop the sample differently;Duck everything under the kick|Tape stop on the last chord;Leave the noise running
+disco|Nu disco|House|118|8|32,32,4|chords;kick;bass|four|bass:.16,snare:.2,chords:.36|Breakdown;Band back;Full band|Bass line and strings together on the one|Filter sweep over four bars, then full band|Let the bass line lead;Claps on two and four;Short chord stabs, off the beat|Drums only, then add the bass;Strings and chords, no kick|Filter the whole mix down and up;Solo the bass for four bars|Drums and percussion to finish;Fade the strings last
+techno|Techno|Techno and trance|134|16|48,32,4|kick;bass;hats|four|bass:.1,hats:.2,perc:.32,snare:.5,chords:.62,pad:.85|Breakdown;Kick back;Full pressure|Kick back in, no warning|High-pass the lot, pull the kick for the last bar|One element at a time;Ride the hats, not the volume;Low rumble under the kick;Tune the percussion by ear|Leave one sound looping;Reverb on the whole mix, then dry|Kick out for one bar only;Open the hats for a phrase;Push the drive on the stab|Mute the tops;Kick and rumble to finish
+minimal|Minimal|Techno and trance|126|16|48,32,8|bass;kick;perc|four|perc:.22,bass:.24,chords:.64,pad:.9|Thin air;Kick back;As full as it gets|Kick and bass return, nothing more|Remove one sound each two bars|Move one small thing at a time;Short sounds, lots of space;Pan the clicks|Percussion alone, very dry;One sound and its echo|Shift one hit by a 16th;Mute a sound you think you need|Take out one part a phrase;End on a single click
+hypnotic|Hypnotic techno|Techno and trance|131|16|64,32,8|bass;hats;kick|four|bass:.08,fx:0,chords:.4,perc:.36,snare:.8|Drift;Pulse back;Deep in the loop|Low end returns under the same loop|Raise the resonance, let go on the one|Do not change the loop, change its filter;Let polyrhythms run;Move over 32 bars, not 8|Loop on, lows off;Blur it with reverb|Turn one knob very slowly;Leave it alone for a whole phrase|Fade by filter, not by muting;The loop is the last thing left
+melodic|Melodic techno|Techno and trance|123|16|48,32,8|kick;bass;hats|four|pad:.34,chords:.4,bass:.24|Breakdown;Kick back;Peak melody|Kick, bass and the melody in full|Long rise on the arpeggio, one bar of air|Hint at the melody, keep it filtered;Bass follows the root;Add width with the pads|Melody alone, open it slowly;Hold one chord for eight bars|Open the filter to the top;Octave up for the last phrase|Close the filter, keep the pads;End on one held note
+acid|Acid|Techno and trance|128|16|32,32,4|kick;hats;bass|four|bass:.06,hats:.2,snare:.34|Acid alone;Kick back;Full squelch|Kick back with the filter wide open|Resonance up, cutoff climbing, stop|Cutoff low, open it over the phrase;Accent a different step;Add slide to two notes|Acid line alone, close the filter;Drive up, decay down|Turn cutoff and resonance together;Drop the kick, let the line run;Shorten the decay|Close the filter all the way;Drums out, line last
+hard|Hard techno|Techno and trance|148|16|32,32,4|kick;hats;perc|four|bass:.06,hats:.16,perc:.28,snare:.4,chords:.55|Breakdown;Kick back;Full force|Distorted kick, straight in|Roll the snare up, two beats of nothing|Drive the kick harder;Ride cymbal in early;Keep the changes quick|Screech and reverb, no lows;Cut to the vocal or the siren|Kick rolls at the phrase end;Swap the kick for a phrase|Tops out, kick stays;Drop the drive before the mix
+ebm|EBM and industrial|Techno and trance|118|8|32,32,4|bass;kick;perc|four|bass:.05,snare:.18,perc:.3,chords:.6|Machine room;Beat back;Full machine|Bass sequence and snare hit together|Metal hits closer and closer, then stop|Bass sequence tight, no reverb;Snare big and gated;Metal percussion off the beat|Bass sequence alone;Noise swells, drums off|Transpose the bass for four bars;Distort the snare|Bass sequence carries it out;One last metal hit
+trance|Trance|Techno and trance|138|16|32,32,4|kick;bass;perc|four|bass:.12,hats:.2,chords:.46,pad:.5|Big breakdown;Kick back;Hands up|Melody in full, kick and offbeat bass|Snare roll and rising noise, one beat of silence|Offbeat bass as soon as the kick settles;Tease the melody, filtered;Hats open on the offbeat|Pads and melody, no drums;Hold the chord and let it breathe;Open the gate slowly|Let the melody play right through;Add the octave for the last phrase|Melody out first;Drums and bass, ready to mix
+psy|Psytrance|Techno and trance|143|16|32,32,4|kick;hats;perc|four|bass:.03,hats:.18,perc:.26,chords:.56,pad:.7|Trip;Kick and bass back;Full flight|Kick and rolling bass, straight in|Zap up the octaves, a bar with no kick|Kick and bass locked, never loud alone;Twist one lead at a time;Stutter on the last beat|Voices and reverb, no pulse;Slow the arpeggio down|Change the lead every phrase;One bar gap, then all of it|Leads out, kick and bass roll on;Long echo on the last zap
+breaks|Breakbeat|Breaks and bass|130|8|32,32,4|bass;kick+snare;chords|broken||Breakdown;Break back;Full break|Break and bass together, loud|Filter the break up, cut to one hit|Start the break filtered;Layer a clean kick under it;Bass answers the snare|Chop the break to one bar;Pads and a vocal, no drums|Cut the drums for two beats;Swap to a second break|Filter the break down;Leave the hats
+electro|Electro|Breaks and bass|128|8|32,32,4|bass;kick+snare;hats|broken|kick:.05,snare:.05,bass:.2,chords:.46|Static;Machine back;Full circuit|808 kick and bass line on the one|Clap roll, robot voice, stop|Drums dry and tight;Bass line syncopated, leave gaps;Cowbell or zap every four bars|Bass line alone;Strings, cold and wide|Mute the kick, keep the snare;Double the hats for a phrase|Drums only;End on the clap and its reverb
+ukg|UK garage|Breaks and bass|132|8|32,32,4|bass;kick;chords|broken|chords:.3,hats:.08|Breakdown;Skip back;Full swing|Bass wobble and the skip together|Vocal chop repeats, faster, then a gap|Swing on the hats;Leave the second kick out;Organ stabs, short|Vocal and chords only;Warp the bass, no drums|Rewind, then drop it again;Swap the bass sound|Bass out, drums skip on;One vocal chop, echoing
+dubstep|Dubstep|Breaks and bass|140|8|32,32,4|bass;kick+snare;hats|broken|bass:.46,pad:.04,snare:.2|Dark space;Halftime back;Full weight|Sub and snare, all at once, huge|Pull the low end, one bar of near silence|Halftime, leave the space empty;Snare on the three, big reverb;Keep the sub out for now|Pads and rain, no sub;Echo the last snare for a bar|Change the wobble rate;Bass out for one bar, then back|Sub out first;Reverb tail to the end
+dnb|Drum and bass|Breaks and bass|174|16|32,32,4|bass;kick+snare;chords|broken|bass:.5,pad:.04,chords:.4|Breakdown;Drums back;Full roll|Drums and bass drop together|Snare roll, bass rises, half a bar empty|Hats and pad first, tease the break;Sub hints, no full bass yet;Eight bars a layer, it goes fast|Pads and vocal, half speed;Filter the break right down|Swap the bass line after 16;Drop the drums for a bar;Double the hats|Bass out, let the break roll;Pads and tops to finish
+jungle|Jungle|Breaks and bass|165|8|32,32,4|bass;kick+snare;chords|broken|bass:.34,kick:.14,snare:.14|Breakdown;Amen back;Full pressure|Chopped break and deep sub together|Pitch the break up, siren, stop|Chop the break, change it every two bars;Sub long and simple;Ragga chop now and then|Pads float, break filtered;Sub alone with echo|Reverse a hit;Roll the snare into the phrase|Break out, sub rings;Leave the pad and the echo
+footwork|Footwork|Breaks and bass|160|8|24,16,4|kick;bass;hats|broken|kick:.05,bass:.2,snare:.34,chords:.4|Half time;Back to double;All the triplets|Kick triplets and sub, straight in|Repeat one chop, tighter and tighter|Kicks in threes;Claps where nobody expects them;Loop a tiny sample|Half the speed, sample only;Sub and claps|Take the kicks out for four;Flip the sample|Sample alone;Stop dead
+triphop|Trip hop|Slow|84|8|24,16,4|kick+snare+hats;chords+pad;bass|slow|pad:.5,bass:.26|Smoke;Beat back;Everything, slowly|Beat and bass, heavy and late|Strings swell, hold, let the needle drop|Beat dusty, behind the time;Bass deep, few notes;Crackle under it all|Strings and voice, no beat;Bass alone, plenty of room|Scratch or stab at the phrase end;Mute the beat for two bars|Beat out, chords hang;Crackle to finish
+hiphop|Hip hop beats|Slow|90|4|32,32,2|kick+snare+hats;bass;chords|slow|bass:.24|Sample alone;Beat back;Full beat|Beat drops with the sample|Cut to the sample, scratch, back in|Sample first, let it loop;Kick and snare hard, hats soft;Bass follows the kick|Loop half the sample;Filter the lows out|Drop the beat on the last bar;Chop the sample another way|Drums out, sample fades;Finish on the loop
+synthwave|Synthwave|Slow|104|8|32,32,4|bass;kick+snare;chords|four|kick:.1,bass:.02,snare:.24,chords:.36,pad:.3|Night drive;Drums back;Full neon|Gated snare and wide chords on the one|Tom fill, held chord, gap|Bass in eighths, steady;Snare big, gated reverb;Arpeggio low in the mix|Pads and arpeggio, no drums;Slow filter on the bass|Lead over the top;Tom fill every eight bars|Drums out, bass drives on;Last chord, long release
+pure|Ambient|Ambient|70|16|999,64,8||air||Emptier;It returns;Widest|All of it, softly|Fade everything but one note|Fade in over a whole phrase;One note, long reverb;Wait longer than feels right|Take it down to one sound;Freeze the reverb|Move one filter, slowly;Let two loops drift apart|Fade by hand;Leave the last tail alone
+drone|Drone|Ambient|60|16|999,64,8||air|pad:0,bass:.14,fx:.24,chords:.44,kick:9,snare:9,hats:9,perc:.8|Hollow;Weight returns;Full spectrum|Low end back, let it shake the room|Raise the feedback, back it off just in time|Add one harmonic;Detune slightly, listen to it beat;Turn slowly, then stop|Remove the root;Only the highest layer|Push the drive a little;Do nothing for a while|Take the top off first;Fade below hearing
+idm|IDM|Ambient|128|8|32,16,4|kick+snare;bass;hats|broken|chords:.04,pad:0,perc:.24,bass:.4|Come apart;Pieces return;Most of it at once|Everything, out of step on purpose|Speed the repeats up until they blur|Break the pattern every fourth bar;Melody simple, drums not;Change the step length on one track|Melody alone, slightly off;Stretch one hit out|Random on, then off;Repeat a hit 32 times|Drums fall apart;Melody last`.split('\n').forEach(l=>{const[k,n,g,bpm,U,vary,out,base,ch,names,drop_n,ten_n,up_n,brk_n,top_n,down_n]=l.split('|'),li=x=>x.split(';'),B=BASE[base];
+ const C=ch?ch.split(',').map(x=>x.split(':')).map(([a,b])=>[a,+b]):[];
+ STY[k]={n,g,bpm:+bpm,U:+U,vary:vary.split(',').map(Number),out:li(out).filter(Boolean),quiet:base==='air',up:{...B.up,...Object.fromEntries(C)},brk:B.brk,down:{...B.down,...Object.fromEntries(C.filter(x=>x[1]>2))},names:li(names),drop_n,ten_n,up_n:li(up_n),brk_n:li(brk_n),top_n:li(top_n),down_n:li(down_n)}});
+Object.assign(STY.dub,{g:'Dub'});Object.assign(STY.ambient,{g:'Dub'});Object.assign(STY.down,{g:'Slow'});
+const GRP=['Dub','House','Techno and trance','Breaks and bass','Slow','Ambient'];
 const SHP={drop:'Breakdown and drop',arch:'Arch',rise:'Rise',fall:'Fall',plateau:'Plateau',valley:'Valley',waves:'Waves',builds:'Builds',steps:'Steps',flat:'Flat',user:'Draw my own'};
 const G0=()=>({style:'dub',shape:'drop',peak:60,count:2,drops:1,seed:1,pts:[5,45,75,30,60,95,60,5]});
 // Breakdown and drop: a groove that holds something back, a breakdown, then everything at once
@@ -299,7 +379,7 @@ const cap=w=>w?w[0].toUpperCase()+w.slice(1):w;
 function shapeIt(p,total){const g=p.gen,S=STY[g.style];total=Math.max(16,Math.round(total/4)*4);const U=total<S.U*8?(total<64?4:8):total>S.U*40?S.U*2:S.U,N=Math.max(2,Math.floor(total/U));
  let q=g.seed*7919|0;const rnd=()=>{q=q+0x6D2B79F5|0;let t=Math.imul(q^q>>>15,1|q);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},used={};
  const NEED=[[/hat/,'hats'],[/kick|beat dry/,'kick'],[/snare/,'snare'],[/bass/i,'bass'],[/chord/,'chords'],[/drums/,'kick']];
- const pick=(k,on)=>{used[k]??=Math.floor(rnd()*9);const ok=S[k].filter(x=>k==='brk_n'||k==='down_n'||NEED.every(([w,z])=>!w.test(x)||p.roles.some((y,j)=>y===z&&on[j])));return ok.length?ok[used[k]++%ok.length]:''};
+ let last='';const pick=(k,on)=>{used[k]??=Math.floor(rnd()*9);const ok=S[k].filter(x=>k==='brk_n'||k==='down_n'||NEED.every(([w,z])=>!w.test(x)||p.roles.some((y,j)=>y===z&&on[j])));if(!ok.length)return'';let x=ok[used[k]++%ok.length];if(x===last&&ok.length>1)x=ok[used[k]++%ok.length];return last=x};
  const jit={};p.roles.forEach(x=>jit[x]??=g.seed===1?0:(rnd()-.5)*.16);
  const e=Array.from({length:N},(_,i)=>Math.max(0,Math.min(1,curve(g,(i+.5)/N))));
  if(!['fall'].includes(g.shape))e[0]=Math.min(e[0],.13);if(g.shape!=='rise')e[N-1]=Math.min(e[N-1],.17);
@@ -307,12 +387,12 @@ function shapeIt(p,total){const g=p.gen,S=STY[g.style];total=Math.max(16,Math.ro
  const top=Math.max(...e),out=[];let brkBefore=false;
  e.forEach((v,i)=>{const mb=Math.max(0,...e.slice(0,i)),ma=Math.max(0,...e.slice(i+1));
   const ph=isD?zs[i][0]:mb>.6&&v<mb-.3&&ma>v+.25?'brk':ma<=v+.02&&mb>v+.02?'down':'up',th=S[ph==='drop'?'up':ph];
-  const val=ph==='brk'?v:v/top,on=p.roles.map(x=>+(ph==='drop'||val>=(th[x]??.6)+((th[x]||0)>0&&th[x]<1?jit[x]:0)));
+  const val=ph==='brk'?v:v/top,on=p.roles.map(x=>+(ph==='drop'?(th[x]??.6)<2:val>=(th[x]??.6)+((th[x]||0)>0&&th[x]<1?jit[x]:0)));
   if(!on.some(Boolean)){const k=p.roles.reduce((a,x,j)=>(th[x]??.6)<(th[p.roles[a]]??.6)?j:a,0);on[k]=1}
   const l=out.at(-1);
-  if(ph==='drop'&&l?.ph!=='drop'){out.push({n:'Drop',b:U,on,o:S.drop_n,ph,back:false});brkBefore=false;return}
+  if(ph==='drop'&&l?.ph!=='drop'){out.push({n:S.quiet?S.names[2]:'Drop',b:U,on,o:S.drop_n,ph,back:false});brkBefore=false;return}
   // The end of a breakdown builds tension: tops creep in, kick and bass stay out
-  if(isD&&ph==='brk'&&zs[i+1]?.[0]==='drop'&&U>=8){const a=Math.floor(U/2),w=p.roles.map((x,j)=>+(on[j]&&x!=='bass'||['hats','perc'].includes(x)));
+  if(isD&&ph==='brk'&&zs[i+1]?.[0]==='drop'&&U>=8){const a=Math.floor(U/2),w=p.roles.map((x,j)=>+(on[j]&&x!=='bass'||!S.quiet&&['hats','perc'].includes(x)));
    if(l?.ph==='brk'&&l.on.join()===on.join())l.b+=U-a;else out.push({n:'',b:U-a,on,o:'',ph,back:false});out.push({n:'Tension',b:a,on:w.some(Boolean)?w:on,o:S.ten_n,ph:'brk',back:false});brkBefore=true;return}
   // More than two entries at once: let the first ones settle for half a phrase
   const adds=l&&ph==='up'&&l.ph==='up'?on.map((x,j)=>x&&!l.on[j]?j:-1).filter(j=>j>=0).sort((a,b)=>(th[p.roles[a]]??.6)-(th[p.roles[b]]??.6)):[];
@@ -327,14 +407,15 @@ function shapeIt(p,total){const g=p.gen,S=STY[g.style];total=Math.max(16,Math.ro
    res.push({n:(d.length>1&&d[0]==='kick'?'Drums':off.join(', '))+' out',b:vl,on:s.on.map((v,j)=>+(v&&!d.includes(p.roles[j]))),o:pick('top_n',s.on.map((v,j)=>+(v&&!d.includes(p.roles[j])))),ph:'var'});s.after=true;left-=chunk;s.back=false;s.n='';s.o='';s.ret=(d.length>1&&d[0]==='kick'?'Drums':off.join(', '))+' back'}
   while(left>32+vl*2){const h=Math.min(32,Math.floor(left/2/8)*8||8);res.push({...s,b:h});left-=h;s.hold=true;s.n='';s.o=''}
   if(left>0)res.push({...s,b:left})}
- const max=Math.max(...res.map(s=>s.on.filter(Boolean).length));let prev=null,seen=false;
+ const max=Math.max(...res.map(s=>s.on.filter(Boolean).length));let prev=null,seen=false,said='';
  return res.map((s,i)=>{const add=p.tracks.filter((_,j)=>s.on[j]&&!prev?.on[j]),gone=p.tracks.filter((_,j)=>!s.on[j]&&prev?.on[j]),cnt=s.on.filter(Boolean).length;let n=s.n,o=s.o;
   if(!n){if(i===0)n='Intro';else if(i===res.length-1&&g.shape!=='rise')n='Outro';else if(!add.length&&!gone.length)n=s.ph==='brk'?S.names[0]+', deeper':'Hold it there';
-   else if(prev?.ph==='var')n=add.length>2?'Drums back':add.join(', ')+' back';else if(s.ph==='brk')n=prev?.ph==='brk'?(add.length?'Building again':'Thinner still'):S.names[0];else if(prev?.ph==='brk')n=S.names[1];
+   else if(prev?.ph==='var'&&s.ph==='brk')n=S.names[0];
+   else if(prev?.ph==='var')n=add.length>2||add.length&&/^Drums/.test(prev.n)?'Drums back':add.length?add.join(', ')+' back':gone.join(' and ')+' out';else if(s.ph==='brk')n=prev?.ph==='brk'?(add.length?'Building again':'Thinner still'):S.names[0];else if(prev?.ph==='brk')n=S.names[1];
    else if(cnt===max&&!seen&&add.length)n=S.names[2];else if(add.length)n=add.length>2?'Groove fills out':add.join(' and ')+' in';else n=gone.length>2?'Strip down':gone.join(' and ')+' out'}
-  if(cnt===max)seen=true;if(!o)o=pick(s.ph==='brk'?'brk_n':s.ph==='down'?'down_n':cnt===max?'top_n':'up_n',s.on);prev=s;return{n:cap(n).slice(0,30),b:s.b,on:s.on,o}})}
+  if(cnt===max)seen=true;const kind=s.ph==='brk'?'brk_n':s.ph==='down'?'down_n':cnt===max||s.ph==='var'?'top_n':'up_n';if(!o)o=pick(kind,s.on);if(o===said){last=said;o=pick(kind,s.on);if(o===said)o=''}said=o||said;prev=s;return{n:cap(n).slice(0,30),b:s.b,on:s.on,o}})}
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-const make=(t,name)=>({id:uid(),name:name||t[0],bpm:t[1],mode:'bars',tracks:STD.split(','),roles:['kick','snare','hats','perc','bass','chords','pad','fx'],gen:{...G0(),style:/Ambient/.test(t[0])?'ambient':/Downbeat/.test(t[0])?'down':'dub'},auto:false,secs:t[2].split('\n').map(l=>{const[n,b,k,o]=l.split('|');return{n,b:+b,on:[...LET].map(c=>+k.includes(c)),o}})});
+const make=(t,name)=>({id:uid(),name:name||t[0],bpm:t[1],mode:'bars',tracks:STD.split(','),roles:['kick','snare','hats','perc','bass','chords','pad','fx'],gen:{...G0(),style:t[3]||(/Ambient/.test(t[0])?'ambient':/Downbeat/.test(t[0])?'down':'dub')},auto:false,secs:t[2].split('\n').map(l=>{const[n,b,k,o]=l.split('|');return{n,b:+b,on:[...LET].map(c=>+k.includes(c)),o}})});
 const cleanGen=x=>{const g=G0(),n=(v,a,b,d)=>Number.isFinite(+v)?Math.min(b,Math.max(a,Math.round(+v))):d;if(x){if(STY[x.style])g.style=x.style;if(SHP[x.shape])g.shape=x.shape;g.peak=n(x.peak,10,90,60);g.count=n(x.count,2,8,2);g.drops=n(x.drops,1,3,1);g.seed=n(x.seed,1,1e6,1);if(Array.isArray(x.pts))g.pts=g.pts.map((d,i)=>n(x.pts[i],0,100,d))}return g};
 const clean=p=>{if(!p||!Array.isArray(p.secs)||!p.secs.length||!Array.isArray(p.tracks))throw 0;const tr=p.tracks.slice(0,12).map(x=>String(x).slice(0,12));
  return{id:uid(),name:String(p.name||'Untitled').slice(0,40),bpm:Math.min(240,Math.max(40,+p.bpm||120)),mode:p.mode==='time'?'time':'bars',tracks:tr,roles:tr.map((x,i)=>ROLES.includes(p.roles?.[i])?p.roles[i]:guess(x)),auto:!!p.auto,gen:cleanGen(p.gen),secs:p.secs.slice(0,64).map(s=>({n:String(s.n||'').slice(0,30),b:Math.min(512,Math.max(1,Math.round(+s.b)||8)),on:tr.map((_,i)=>s.on?.[i]?1:0),o:String(s.o||'').slice(0,90)}))}};
@@ -369,14 +450,17 @@ const edit=f=>{mark();f(P());redraw()},hand=f=>edit(p=>{p.auto=false;f(p)});
 $('tpls').innerHTML=TPL.map((t,i)=>`<button data-t="${i}">${t[0]}<small>${i===TPL.length-1?'No tracks set, 16-bar phrases':t[1]+' BPM, '+sum(make(t).secs)+' bars'}</small></button>`).join('');
 $('tpls').onclick=e=>{const b=e.target.closest('button');if(b)edit(p=>{const n=make(TPL[b.dataset.t]),own=!TPL.some(t=>t[0]===p.name);Object.assign(p,n,{id:p.id,t:0,name:own?p.name:n.name,mode:p.mode})})};
 const reshape=f=>edit(p=>{const t=p.mode==='time'&&p.t?Math.round(p.t*p.bpm/240/8)*8:sum(p.secs);f(p.gen,p);p.auto=true;p.secs=shapeIt(p,t)});
-const drawShape=()=>{const g=P().gen;$('styles').innerHTML=Object.entries(STY).map(([k,v])=>`<button id="y-${k}" aria-pressed="${k===g.style}">${v.n}</button>`).join('');
+let grp='';
+const drawShape=()=>{const g=P().gen,own=STY[g.style].g,at=grp||own;$('groups').innerHTML=GRP.map((x,i)=>`<button id="g-${i}" aria-pressed="${x===at}">${x}</button>`).join('');
+ $('styles').innerHTML=Object.entries(STY).filter(([,v])=>v.g===at).map(([k,v])=>`<button id="y-${k}" aria-pressed="${k===g.style}">${v.n}<small>${v.bpm}</small></button>`).join('');
  $('shapes').innerHTML=Object.entries(SHP).map(([k,v])=>`<button id="s-${k}" aria-pressed="${k===g.shape&&P().auto}">${v}</button>`).join('');
  const cnt=['waves','builds','steps'].includes(g.shape),dk=g.shape==='drop',pk=dk?g.drops===1:['arch','plateau','valley','steps'].includes(g.shape)&&!cnt;$('pkl').textContent=cnt?{waves:'Swells',builds:'Builds',steps:'Steps'}[g.shape]:dk?'Drop lands at':g.shape==='valley'?'Low point at':'Peak at';$('pkv').textContent=cnt?g.count:g.peak+'%';
  for(const i of['pkl','pk-','pkv','pk+'])$(i).hidden=!cnt&&!pk;for(const i of['dkl','dk-','dkv','dk+'])$(i).hidden=!dk;$('dkv').textContent=g.drops;drawCurve()};
 const drawCurve=()=>{const g=P().gen,c=$('curve'),w=c.clientWidth||600,H=146,y=v=>H-6-v*(H-22),u=g.shape==='user';c.setAttribute('viewBox',`0 0 ${w} ${H}`);c.classList.toggle('fix',!u);
  let d=`M0 ${H}`;for(let i=0;i<=200;i++)d+=`L${(i/200*w).toFixed(1)} ${y(Math.min(1,Math.max(0,curve(g,i/200)))).toFixed(1)}`;
  c.innerHTML=`<path d="${d}L${w} ${H}Z"/>`+(u?g.pts.map((v,i)=>`<circle id="c${i}" tabindex="0" role="slider" aria-label="Energy point ${i+1}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}" cx="${14+i/7*(w-28)}" cy="${y(v/100)}" r="12"/>`).join(''):'')};
-$('styles').onclick=e=>{const k=e.target.id?.slice(2);if(STY[k])reshape((g,p)=>{if([...Object.values(STY).map(x=>x.bpm),...TPL.map(x=>x[1])].includes(p.bpm))p.bpm=STY[k].bpm;g.style=k})};
+$('groups').onclick=e=>{const b=e.target.closest('button');if(b){grp=GRP[b.id.slice(2)];drawShape();$(b.id).focus()}};
+$('styles').onclick=e=>{const k=e.target.closest('button')?.id.slice(2);if(STY[k])reshape((g,p)=>{if([...Object.values(STY).map(x=>x.bpm),...TPL.map(x=>x[1])].includes(p.bpm))p.bpm=STY[k].bpm;if(Object.values(STY).some(x=>p.name===x.n+' set'))p.name=STY[k].n+' set';g.style=k})};
 $('shapes').onclick=e=>{const k=e.target.id?.slice(2);if(SHP[k])reshape(g=>{g.shape=k;if(k==='drop')g.peak=Math.min(80,Math.max(30,g.peak));if(k==='steps'&&g.count<3)g.count=4})};
 for(const[i,d]of[['pk-',-1],['pk+',1]])$(i).onclick=()=>reshape(g=>{if(['waves','builds','steps'].includes(g.shape))g.count=Math.min(8,Math.max(2,g.count+d));else{const o=g.shape==='drop';g.peak=Math.min(o?80:90,Math.max(o?30:10,g.peak+d*10))}});
 for(const[i,d]of[['dk-',-1],['dk+',1]])$(i).onclick=()=>reshape(g=>g.drops=Math.min(3,Math.max(1,g.drops+d)));
